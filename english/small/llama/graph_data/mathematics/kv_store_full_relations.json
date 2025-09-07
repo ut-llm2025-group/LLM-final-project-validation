@@ -1,0 +1,8430 @@
+{
+  "doc-f785b686e86e121500f8dad3c7bde5c7": {
+    "relation_pairs": [
+      [
+        "Dominik Hierner",
+        "iOS components of libpd"
+      ],
+      [
+        "Alex",
+        "Taylor"
+      ],
+      [
+        "PdAudioController",
+        "PdBase"
+      ],
+      [
+        "GuitarTunerActivity",
+        "PdService"
+      ],
+      [
+        "RjDj Player for iOS",
+        "ScenePlayer"
+      ],
+      [
+        "Reality Jockey Ltd.",
+        "RjDj"
+      ],
+      [
+        "BSD license ",
+        "libpd"
+      ],
+      [
+        "O'Reilly Media",
+        "Peter Brinkmann"
+      ],
+      [
+        "Applications",
+        "libpd"
+      ],
+      [
+        "Properties",
+        "libpd"
+      ],
+      [
+        "GTViewController ",
+        "UIWindow "
+      ],
+      [
+        "Android Software Development Kit (SDK)",
+        "Applications"
+      ],
+      [
+        "440Hz",
+        "MIDI note value 69"
+      ],
+      [
+        "Java Development Kit (JDK)",
+        "libpd "
+      ],
+      [
+        "RjDj",
+        "ScenePlayer"
+      ],
+      [
+        "Chapter 4",
+        "libpd"
+      ],
+      [
+        "git clone",
+        "terminal"
+      ],
+      [
+        "Cupcake",
+        "VersionedAudioFormat.java"
+      ],
+      [
+        "O'Reilly books may be purchased for educational, business, or sales promotional use.",
+        "http://my.safaribooksonline.com "
+      ],
+      [
+        "Python programming language",
+        "libpd library"
+      ],
+      [
+        "RjDj Player for iOS",
+        "iOS App Store"
+      ],
+      [
+        "GTViewController",
+        "PdDispatcher"
+      ],
+      [
+        "GTViewController",
+        "_\"PitchView.h\""
+      ],
+      [
+        "PitchView",
+        "pitch_label"
+      ],
+      [
+        "Reality Jockey Ltd.",
+        "libpd"
+      ],
+      [
+        "Accelerometer",
+        "Gyroscope"
+      ],
+      [
+        "Android Software Development Kit (SDK)",
+        "libpd "
+      ],
+      [
+        "PdBase ",
+        "libpd "
+      ],
+      [
+        "PdAudio",
+        "Pure Data"
+      ],
+      [
+        "GuitarTuner ",
+        "iPod Simulator "
+      ],
+      [
+        "GitHub",
+        "libpd.git"
+      ],
+      [
+        "Tokyo ",
+        "World Athletics Championship"
+      ],
+      [
+        "Reality Jockey Ltd.",
+        "RjDj "
+      ],
+      [
+        "GuitarTuner",
+        "libpd-ios"
+      ],
+      [
+        "Android Software Development Kit (SDK)",
+        "Android developer site "
+      ],
+      [
+        "Accelerometer",
+        "ScenePlayer"
+      ],
+      [
+        "Android Development Tools (ADT)",
+        "Eclipse"
+      ],
+      [
+        "Git ",
+        "libpd "
+      ],
+      [
+        "Miller Puckette",
+        "Pure Data"
+      ],
+      [
+        "Richard Lawler",
+        "iOS sample projects and Objective-C bindings of libpd"
+      ],
+      [
+        "Abstractions",
+        "Pd code organization"
+      ],
+      [
+        "GNU Lesser General Public License ",
+        "expr~"
+      ],
+      [
+        "PdCore ",
+        "libpd"
+      ],
+      [
+        "Android Developers Blog",
+        "Java"
+      ],
+      [
+        "C++ wrapper for libpd and openFrameworks integration",
+        "Dan Wilcox"
+      ],
+      [
+        "Android API",
+        "libpd API"
+      ],
+      [
+        "GNU General Public License ",
+        "expr"
+      ],
+      [
+        "Android Development Tools",
+        "manufacturer-specific tweaks"
+      ],
+      [
+        "Chris McCormick",
+        "PdWebkitDroid"
+      ],
+      [
+        "Android software development kit (SDK)",
+        "libpd library"
+      ],
+      [
+        "RjDj",
+        "Rob Thomas"
+      ],
+      [
+        "PdBase",
+        "tuner.pd"
+      ],
+      [
+        "O'Reilly books may be purchased for educational, business, or sales promotional use.",
+        "corporate@oreilly.com \"<|\"Contact corporate@oreilly.com for more information about purchasing O'Reilly books."
+      ],
+      [
+        "Shawn Wallace",
+        "book about libpd"
+      ],
+      [
+        "Bastille Day 2010 event",
+        "Motorola Droid device"
+      ],
+      [
+        "GitBash",
+        "Unix command line"
+      ],
+      [
+        "Crude Oil",
+        "Omega Energy"
+      ],
+      [
+        "GTViewController",
+        "patch"
+      ],
+      [
+        "Pd Vanilla",
+        "RjDj Development Library (rjlib)"
+      ],
+      [
+        "HTTP Proxy",
+        "RjDj Player for iOS"
+      ],
+      [
+        "Apple ",
+        "Google "
+      ],
+      [
+        "C++ programming language",
+        "openFrameworks framework"
+      ],
+      [
+        "Taylor",
+        "The Device"
+      ],
+      [
+        "Daleks",
+        "Pd"
+      ],
+      [
+        "SD card",
+        "ScenePlayer"
+      ],
+      [
+        "Android Development Tools",
+        "Pd for Android"
+      ],
+      [
+        "IBinder",
+        "PdService"
+      ],
+      [
+        "Git ",
+        "Xcode 4.2 "
+      ],
+      [
+        "API Level 3 (Cupcake) ",
+        "Devices running Cupcake or Donut "
+      ],
+      [
+        "GTViewController ",
+        "UIApplication "
+      ],
+      [
+        "Pd",
+        "libpd"
+      ],
+      [
+        "Git",
+        "Mac"
+      ],
+      [
+        "Noah Carter",
+        "World Athletics Championship"
+      ],
+      [
+        "iOS",
+        "libpd"
+      ],
+      [
+        "Attribute Inspector tab ",
+        "GTViewController.xib "
+      ],
+      [
+        "Miller Puckette",
+        "_Theory and Technique of Electronic Music_"
+      ],
+      [
+        "AudioToolbox.framework",
+        "PdAudioController"
+      ],
+      [
+        "GitHub ",
+        "Xcode 4.2"
+      ],
+      [
+        "Xcode 4.2 ",
+        "iOS device "
+      ],
+      [
+        "Federal Reserve",
+        "Stock markets"
+      ],
+      [
+        "Pd Vanilla",
+        "libpd"
+      ],
+      [
+        "RjDj",
+        "rj_image"
+      ],
+      [
+        "Pure Data",
+        "libpd"
+      ],
+      [
+        "RjDj",
+        "Table 3-1"
+      ],
+      [
+        "TextView",
+        "main.xml"
+      ],
+      [
+        "Pd Vanilla",
+        "expr~"
+      ],
+      [
+        "Android Branch of libpd",
+        "libpd Audio glue"
+      ],
+      [
+        "PdDispatcher",
+        "fiddle~ source code"
+      ],
+      [
+        "Naim Falandino",
+        "libpd"
+      ],
+      [
+        "User ",
+        "libpd "
+      ],
+      [
+        "GNU General Public License",
+        "Pd Vanilla"
+      ],
+      [
+        "Figure 2-5 ",
+        "Pd "
+      ],
+      [
+        "Alex",
+        "Jordan"
+      ],
+      [
+        "AudioWrapper",
+        "PdAudio"
+      ],
+      [
+        "Android developer site ",
+        "libpd wiki "
+      ],
+      [
+        "Pure Data",
+        "Reality Jockey Ltd."
+      ],
+      [
+        "Android devices",
+        "ScenePlayer"
+      ],
+      [
+        "PdAudio",
+        "init method"
+      ],
+      [
+        "PhoneStateListener",
+        "TelephonyManager"
+      ],
+      [
+        "Android",
+        "libpd"
+      ],
+      [
+        "Pure Data Convention 2011",
+        "Weimar"
+      ],
+      [
+        "Git",
+        "Xcode 4.2"
+      ],
+      [
+        "Jordan",
+        "Taylor"
+      ],
+      [
+        "Android developer site ",
+        "Git "
+      ],
+      [
+        "Michael Breidenbrücker",
+        "libpd's iOS components"
+      ],
+      [
+        "Frank Barknecht",
+        "RjDj scene for libpd"
+      ],
+      [
+        "iPhone ",
+        "iPod Touch "
+      ],
+      [
+        "PdAudio ",
+        "libpd"
+      ],
+      [
+        "Figure 6-11 ",
+        "connections tab "
+      ],
+      [
+        "Canvas ",
+        "Object "
+      ],
+      [
+        "iOS software development kit (SDK)",
+        "libpd library"
+      ],
+      [
+        "PdBase ",
+        "PdDispatcher "
+      ],
+      [
+        "Android Apps",
+        "Market Selloff"
+      ],
+      [
+        "Peter Kirn",
+        "libpd"
+      ],
+      [
+        "Object ",
+        "Put"
+      ],
+      [
+        "World Scientific",
+        "_Theory and Technique of Electronic Music_"
+      ],
+      [
+        "Android",
+        "Java concurrency"
+      ],
+      [
+        "Joe White",
+        "RjDj"
+      ],
+      [
+        "EGit",
+        "Eclipse"
+      ],
+      [
+        "Apple App Store",
+        "RjDj Player for iOS"
+      ],
+      [
+        "Reality Jockey Ltd.",
+        "ScenePlayer"
+      ],
+      [
+        "PdDispatcher",
+        "patch"
+      ],
+      [
+        "Android Audio ",
+        "Device "
+      ],
+      [
+        "Pd Vanilla",
+        "expr"
+      ],
+      [
+        "Android ScenePlayer",
+        "RjDj Development Library (rjlib)"
+      ],
+      [
+        "Johannes Kreidler",
+        "Pd Tutorial"
+      ],
+      [
+        "Android device",
+        "libpd wiki at GitHub"
+      ],
+      [
+        "Chris McCormick",
+        "PdDroidParty"
+      ],
+      [
+        "CircleOfFifths",
+        "ScenePlayer"
+      ],
+      [
+        "fiddle~ object ",
+        "microphone input "
+      ],
+      [
+        "Frank Barknecht",
+        "RjDj"
+      ],
+      [
+        "Bérenger Recoules",
+        "Stereolux"
+      ],
+      [
+        "Pure Data (Pd)",
+        "libpd-ios"
+      ],
+      [
+        "AndroidManifest.xml",
+        "project.properties "
+      ],
+      [
+        "Chris McCormick's rjzserver tool",
+        "RjDj Development Library (rjlib)"
+      ],
+      [
+        "MIDI",
+        "libpd"
+      ],
+      [
+        "Global Tech Index",
+        "Nexon Technologies"
+      ],
+      [
+        "GitHub",
+        "libpd"
+      ],
+      [
+        "Pd for iOS ",
+        "libpd "
+      ],
+      [
+        "AVAudioSessionDelegate",
+        "PdDispatcher"
+      ],
+      [
+        "Rich Eakin",
+        "patch file management in libpd"
+      ],
+      [
+        "Gyroscope",
+        "RjDj"
+      ],
+      [
+        "midinote",
+        "patch "
+      ],
+      [
+        "AVFoundation.framework",
+        "GTAppDelegate"
+      ],
+      [
+        "$0 tag",
+        "Pd patch identification"
+      ],
+      [
+        "Andy Farnell",
+        "_Designing Sound_"
+      ],
+      [
+        "Figure 2-4 ",
+        "Pd "
+      ],
+      [
+        "RjDj",
+        "rj_text"
+      ],
+      [
+        "libpd Audio glue",
+        "sample apps"
+      ],
+      [
+        "Pd Everywhere forum",
+        "libpd wiki at GitHub"
+      ],
+      [
+        "EGit",
+        "Xcode 4.2"
+      ],
+      [
+        "Miller Puckette",
+        "libpd"
+      ],
+      [
+        "Xcode",
+        "libpd-ios"
+      ],
+      [
+        "GTAppDelegate",
+        "UIApplicationDelegate"
+      ],
+      [
+        "Chapter 6 ",
+        "Pd for iOS "
+      ],
+      [
+        "Xcode 4.2",
+        "libpd community"
+      ],
+      [
+        "MIT Press",
+        "_Designing Sound_"
+      ],
+      [
+        "Guitar Tuner Patch",
+        "second version"
+      ],
+      [
+        "RjDj",
+        "rjlib"
+      ],
+      [
+        "GTViewController ",
+        "trigger "
+      ],
+      [
+        "O'Reilly Media",
+        "Shawn Wallace"
+      ],
+      [
+        "Pd patch",
+        "RjDj"
+      ],
+      [
+        "Pd",
+        "rjzserver"
+      ],
+      [
+        "ADT Version 15",
+        "Eclipse 3.7"
+      ],
+      [
+        "Apple's iOS Developer Program ",
+        "Xcode "
+      ],
+      [
+        "GTViewController",
+        "tuner.pd"
+      ],
+      [
+        "Android ",
+        "Device "
+      ],
+      [
+        "GTViewController",
+        "PitchView"
+      ],
+      [
+        "Bundle",
+        "ComponentName"
+      ],
+      [
+        "MIDI",
+        "OSC (Open Sound Control)"
+      ],
+      [
+        "PdExtended ",
+        "libpd "
+      ],
+      [
+        "Atsuke",
+        "Frank Barknecht"
+      ],
+      [
+        "PdDispatcher ",
+        "PdUiDispatcher "
+      ],
+      [
+        "PdService",
+        "libpd"
+      ],
+      [
+        "Android Native Development Toolkit (NDK)",
+        "Android Software Development Kit (SDK)"
+      ],
+      [
+        "GuitarTuner",
+        "iOS devices"
+      ],
+      [
+        "Android Market",
+        "libpd"
+      ],
+      [
+        "Inlet",
+        "Outlet "
+      ],
+      [
+        "O'Reilly Media",
+        "Safari Books Online"
+      ],
+      [
+        "PdDispatcher",
+        "libpd"
+      ],
+      [
+        "RjDj",
+        "your.server.com"
+      ],
+      [
+        "Bérenger Recoules",
+        "RjDj"
+      ],
+      [
+        "Pd patch",
+        "libpd library"
+      ],
+      [
+        "Android",
+        "PdService"
+      ],
+      [
+        "Cruz",
+        "Jordan"
+      ],
+      [
+        "O'Reilly Media",
+        "Shop O'Reilly Media"
+      ],
+      [
+        "Android ",
+        "iPhone "
+      ],
+      [
+        "PdAudio ",
+        "libpd "
+      ],
+      [
+        "Android Audio ",
+        "GuitarTunerActivity "
+      ],
+      [
+        "Hans-Christoph Steiner",
+        "libpd"
+      ],
+      [
+        "GTAppDelegate",
+        "PdAudioController"
+      ],
+      [
+        "Android Development Tools (ADT)",
+        "Eclipse "
+      ],
+      [
+        "PdBase",
+        "fiddle~"
+      ],
+      [
+        "Android Software Development Kit (SDK)",
+        "Eclipse"
+      ],
+      [
+        "PdUiDispatcher",
+        "ScenePlayer app"
+      ],
+      [
+        "Pd ",
+        "libpd "
+      ],
+      [
+        "PdAudio ",
+        "System "
+      ],
+      [
+        "Git submodule",
+        "libpd-ios"
+      ],
+      [
+        "Roman Haefeli",
+        "World Quantizer"
+      ],
+      [
+        "Pd",
+        "World Athletics Championship "
+      ],
+      [
+        "Lazy Class Loading",
+        "libpd"
+      ],
+      [
+        "Martin Roth",
+        "iOS components of libpd"
+      ]
+    ],
+    "count": 202,
+    "create_time": 1754592306,
+    "update_time": 1754592306,
+    "_id": "doc-f785b686e86e121500f8dad3c7bde5c7"
+  },
+  "doc-02bea33c749f53dc80e15317dc4a761f": {
+    "relation_pairs": [
+      [
+        "\"James'",
+        "Army Truck"
+      ],
+      [
+        "Argus",
+        "Mayon"
+      ],
+      [
+        "\"National Defence Forces '",
+        "December 1988 "
+      ],
+      [
+        "Ellie",
+        "Hospital"
+      ],
+      [
+        "\"James'",
+        "Freedom Square"
+      ],
+      [
+        "John Marsden",
+        "So Much To Tell You"
+      ],
+      [
+        "Doug Mottram",
+        "Hospital where Cathy was staying"
+      ],
+      [
+        "James ",
+        "Lab 17"
+      ],
+      [
+        "\"Giselle'",
+        "Casterton"
+      ],
+      [
+        "Ellie",
+        "television room"
+      ],
+      [
+        "Dead Man",
+        "Rouse"
+      ],
+      [
+        "James",
+        "Ravenswood"
+      ],
+      [
+        "Andrew Mottram",
+        "Doug Mottram"
+      ],
+      [
+        "James",
+        "The Camp"
+      ],
+      [
+        "The Dead Man",
+        "The Village Constable"
+      ],
+      [
+        "Freedom Square",
+        "James"
+      ],
+      [
+        "James",
+        "The Dog"
+      ],
+      [
+        "Luke",
+        "bootboy Alexander"
+      ],
+      [
+        "Do We Dare?",
+        "Johnno"
+      ],
+      [
+        "\"James'",
+        "mother"
+      ],
+      [
+        "James",
+        "Ma P"
+      ],
+      [
+        "James",
+        "Woman in Kitchen"
+      ],
+      [
+        "The old clock tower",
+        "Two planes"
+      ],
+      [
+        "Cathy Mottram",
+        "Volvo"
+      ],
+      [
+        "American Army",
+        "Tiffany"
+      ],
+      [
+        "\"James'",
+        "Boy on Verandah"
+      ],
+      [
+        "\"Giles'",
+        "Zella"
+      ],
+      [
+        "The Girl",
+        "The Nurse"
+      ],
+      [
+        "John Marsden",
+        "Mandy"
+      ],
+      [
+        "16° 50' 0\", 90° 0' 0",
+        "James "
+      ],
+      [
+        "Argus",
+        "The Valley"
+      ],
+      [
+        "James",
+        "Oak Tree"
+      ],
+      [
+        "State Department",
+        "U.S. Consulate"
+      ],
+      [
+        "James",
+        "The Machine"
+      ],
+      [
+        "dog",
+        "swaggie"
+      ],
+      [
+        "James",
+        "Mr. Woodforde's Machine"
+      ],
+      [
+        "Building H",
+        "Mr. Woodforde"
+      ],
+      [
+        "The Car",
+        "The Police"
+      ],
+      [
+        "John Marsden",
+        "So Much to Tell You"
+      ],
+      [
+        "Alexander Karatzann",
+        "Luke"
+      ],
+      [
+        "Hartford, Conn.",
+        "Ringling Brothers and Barnum & Bailey Circus"
+      ],
+      [
+        "Incas and Conquistadors from Peru",
+        "Nameless Bloated Bodies from the Sea "
+      ],
+      [
+        "James",
+        "Monopoly Game"
+      ],
+      [
+        "Newsboys",
+        "The Mystery Killer"
+      ],
+      [
+        "Andrew Reeve",
+        "Mr Angus"
+      ],
+      [
+        "The Doctor",
+        "The Nurse"
+      ],
+      [
+        "Andrew Mottram",
+        "Cathy Mottram"
+      ],
+      [
+        "Doug Mottram",
+        "city"
+      ],
+      [
+        "Mr Woodforde",
+        "The Man"
+      ],
+      [
+        "Oak Tree",
+        "Possums"
+      ],
+      [
+        "Shy Dark Man from Melbourne 1942 ",
+        "Thousands of Soldiers - Illiterate Peasants who Spent Rest of Lives Wandering Russian Roads "
+      ],
+      [
+        "Eric",
+        "James and Ellie"
+      ],
+      [
+        "Central America ",
+        "MR WOODFORDE'S MACHINE"
+      ],
+      [
+        "Federal Reserve Policy Announcement",
+        "Market Selloff"
+      ],
+      [
+        "Lab 17 Building",
+        "The Square"
+      ],
+      [
+        "Displaced Person",
+        "James' class "
+      ],
+      [
+        "ABC Radio",
+        "Terry Lane"
+      ],
+      [
+        "Frankie",
+        "James"
+      ],
+      [
+        "Grandmother",
+        "James"
+      ],
+      [
+        "Australia",
+        "The Court"
+      ],
+      [
+        "Kalkadoon Language",
+        "Lardie Moonlight"
+      ],
+      [
+        "Girl",
+        "James"
+      ],
+      [
+        "James",
+        "Playground"
+      ],
+      [
+        "Card Games and Videos",
+        "James"
+      ],
+      [
+        "swings",
+        "yoyos"
+      ],
+      [
+        "James",
+        "swaggie"
+      ],
+      [
+        "Crude Oil",
+        "Omega Energy"
+      ],
+      [
+        "James",
+        "The Ocean"
+      ],
+      [
+        "Doug Mottram",
+        "Jem"
+      ],
+      [
+        "Security",
+        "The Police"
+      ],
+      [
+        "James",
+        "The World Athletics Championship"
+      ],
+      [
+        "James",
+        "Mt Speakman"
+      ],
+      [
+        "James",
+        "Technicians' Store Counter"
+      ],
+      [
+        "All Saints College Bathurst",
+        "John Marsden"
+      ],
+      [
+        "Dr Matheson",
+        "James"
+      ],
+      [
+        "Missing Persons Bureau",
+        "Red Cross"
+      ],
+      [
+        "Ellie's Old Friends",
+        "Playground"
+      ],
+      [
+        "Doug Mottram",
+        "Jane"
+      ],
+      [
+        "James",
+        "scarlet fever"
+      ],
+      [
+        "Melbourne",
+        "Tiffany"
+      ],
+      [
+        "Herbert",
+        "Michell's Chalet"
+      ],
+      [
+        "Goulburn",
+        "James"
+      ],
+      [
+        "James",
+        "The Baby"
+      ],
+      [
+        "Andrew Mottram",
+        "Raffael"
+      ],
+      [
+        "James",
+        "Mr Woodforde"
+      ],
+      [
+        "James",
+        "Nancy"
+      ],
+      [
+        "Incas and Conquistadors from Peru ",
+        "Unknown Soldiers of Every Country "
+      ],
+      [
+        "Mandy",
+        "Tracey"
+      ],
+      [
+        "James",
+        "The Bird"
+      ],
+      [
+        "John Marsden",
+        "Letters from the Inside"
+      ],
+      [
+        "Consul",
+        "Sister Josephine"
+      ],
+      [
+        "\"Giles'",
+        "Mrs. Collinson"
+      ],
+      [
+        "Nancy",
+        "The Escalators"
+      ],
+      [
+        "Cathy Mottram",
+        "medical supply company"
+      ],
+      [
+        "Tiffany",
+        "victim"
+      ],
+      [
+        "Jane",
+        "Raffael"
+      ],
+      [
+        "Castle Dundas",
+        "manager"
+      ],
+      [
+        "Cathy Mottram",
+        "Doug Mottram"
+      ],
+      [
+        "Gold Futures",
+        "Market Selloff"
+      ],
+      [
+        "Hardingstone village",
+        "Northampton"
+      ],
+      [
+        "James",
+        "Torch"
+      ],
+      [
+        "James",
+        "Lab 17"
+      ],
+      [
+        "Max",
+        "Sybil"
+      ],
+      [
+        "\"James'",
+        "Ellie's Sister"
+      ],
+      [
+        "\"James'",
+        "father"
+      ],
+      [
+        "Mr. Woodforde",
+        "The Judge's Machine"
+      ],
+      [
+        "James",
+        "The Tree"
+      ],
+      [
+        "James",
+        "The World at War"
+      ],
+      [
+        "Alexander Karatzann",
+        "West Wing"
+      ],
+      [
+        "James",
+        "The Book of Lists"
+      ],
+      [
+        "\"James'",
+        "Elm Tree"
+      ],
+      [
+        "The Girl",
+        "The Girl's Parents"
+      ],
+      [
+        "James",
+        "Technicians' Store"
+      ],
+      [
+        "Girl",
+        "July 4th Bomb Explosion"
+      ],
+      [
+        "James",
+        "The Island of Light"
+      ],
+      [
+        "Alexander Karatzann",
+        "Castle Dundas"
+      ],
+      [
+        "Luke",
+        "Sara"
+      ],
+      [
+        "Melbourne",
+        "Tram"
+      ],
+      [
+        "James",
+        "The girl with the scarred face"
+      ],
+      [
+        "Freedom Square",
+        "The Camp"
+      ],
+      [
+        "James",
+        "The Soldier"
+      ],
+      [
+        "James",
+        "The Judge's Machine"
+      ],
+      [
+        "Faynman ",
+        "Martin Kruskal "
+      ],
+      [
+        "Cathy Mottram",
+        "nursing home"
+      ],
+      [
+        "Frankie",
+        "the narrator"
+      ],
+      [
+        "James",
+        "The Research Centre"
+      ],
+      [
+        "Court",
+        "Justice Adler"
+      ],
+      [
+        "London",
+        "Rouse"
+      ],
+      [
+        "The Mayans",
+        "The Pottery Stall"
+      ],
+      [
+        "19th century servant",
+        "Castle Dundas"
+      ],
+      [
+        "Boy on Verandah",
+        "Cockatoo's Cage"
+      ],
+      [
+        "\"James'",
+        "Medical Centre"
+      ],
+      [
+        "Mt Speakman",
+        "Peta and Rupert's Flat"
+      ],
+      [
+        "Sybil and Max ",
+        "the park"
+      ],
+      [
+        "Masonite",
+        "Mr. Woodforde's Machine"
+      ],
+      [
+        "Army of Lost People from Book ",
+        "Little Girl from Connecticut "
+      ],
+      [
+        "James",
+        "mother"
+      ],
+      [
+        "John Marsden",
+        "Tracey"
+      ],
+      [
+        "Mother",
+        "Nancy"
+      ],
+      [
+        "8th Duchess",
+        "Castle Dundas"
+      ],
+      [
+        "Luke",
+        "pageboy Alexander"
+      ],
+      [
+        "Diplomatic Corps",
+        "State Department"
+      ],
+      [
+        "\"James'",
+        "Daddy"
+      ],
+      [
+        "John Simpson",
+        "Mr Justice Adler"
+      ],
+      [
+        "Asthma Pump",
+        "Ellie"
+      ],
+      [
+        "John Marsden",
+        "The Journey"
+      ],
+      [
+        "James",
+        "The Stone Wall"
+      ],
+      [
+        "The Cooking Fire",
+        "The Food"
+      ],
+      [
+        "John Marsden",
+        "Paul Zindel"
+      ],
+      [
+        "Grigor",
+        "Sister Josephine"
+      ],
+      [
+        "Freedom Square Excavations",
+        "James"
+      ],
+      [
+        "\"James'",
+        "James' mother"
+      ],
+      [
+        "Alex",
+        "The Charge Sister"
+      ],
+      [
+        "The Baby",
+        "The Girl"
+      ],
+      [
+        "James",
+        "Mr Woodforde's machine"
+      ],
+      [
+        "\"James'",
+        "Parents"
+      ],
+      [
+        "The Mayans",
+        "Tikal, Guatemala"
+      ],
+      [
+        "Market Selloff",
+        "Nexon Technologies"
+      ],
+      [
+        "Lab 17",
+        "Mr. Woodforde"
+      ],
+      [
+        "James Sat In Class With Books",
+        "_Minter's Illustrated Atlas of the World and All It Contains._ Map of Connecticut "
+      ],
+      [
+        "James",
+        "The Shelter"
+      ],
+      [
+        "Civilians",
+        "Soldiers"
+      ],
+      [
+        "Bootboy Alexander",
+        "Castle Dundas"
+      ],
+      [
+        "The Marketplace",
+        "The Mayans"
+      ],
+      [
+        "World War",
+        "girl"
+      ],
+      [
+        "\"James'",
+        "Mr. Woodforde's Machine"
+      ],
+      [
+        "Desperate Beaten Millions of Kampucheans ",
+        "Mad World War II Survivors from Pacific Islands "
+      ],
+      [
+        "Ellie's old friends",
+        "James"
+      ],
+      [
+        "Ellie",
+        "James"
+      ],
+      [
+        "Administration Building",
+        "James"
+      ],
+      [
+        "The Bomb",
+        "The Girl"
+      ],
+      [
+        "Roy P Kerr ",
+        "Wheeler "
+      ],
+      [
+        "John Simpson",
+        "Tiffany Guinness"
+      ],
+      [
+        "Flyscreen",
+        "Window"
+      ],
+      [
+        "Nancy",
+        "Policemen"
+      ],
+      [
+        "Bomb",
+        "Girl"
+      ],
+      [
+        "Jacqui Squire",
+        "James"
+      ],
+      [
+        "Boy",
+        "Girl"
+      ],
+      [
+        "Grandma's House",
+        "The Boy"
+      ],
+      [
+        "Alex",
+        "James"
+      ],
+      [
+        "James",
+        "The Girl"
+      ],
+      [
+        "Field Hospital",
+        "War"
+      ],
+      [
+        "James",
+        "MR WOODFORDE'S MACHINE"
+      ],
+      [
+        "Mr Woodforde",
+        "World War II"
+      ],
+      [
+        "795 AD, June 16 at 1130 hours ",
+        "Central America "
+      ],
+      [
+        "Bomb",
+        "Field Hospital"
+      ],
+      [
+        "\"Ellie's Sister and James'",
+        "Grandma"
+      ],
+      [
+        "Doug Mottram",
+        "Saab"
+      ],
+      [
+        "James",
+        "The Coleslaw Owners"
+      ],
+      [
+        "John Marsden",
+        "Sydney University"
+      ],
+      [
+        "Sister Angelique",
+        "Sister Josephine"
+      ],
+      [
+        "Nuns",
+        "Refugees"
+      ],
+      [
+        "Ellie",
+        "James' Mother"
+      ],
+      [
+        "James",
+        "boy"
+      ],
+      [
+        "Frances Wu",
+        "James"
+      ],
+      [
+        "James",
+        "_Minter's Illustrated Atlas of the World and All It Contains._"
+      ],
+      [
+        "James",
+        "Max and Sybil"
+      ],
+      [
+        "The Baby",
+        "The Woman"
+      ],
+      [
+        "The Ambulances",
+        "The Girl's Parents"
+      ],
+      [
+        "The Doctor",
+        "The Girl"
+      ],
+      [
+        "Carla Robinson",
+        "Krogmann Post Office"
+      ],
+      [
+        "Aboriginal Woman",
+        "Lardie Moonlight"
+      ],
+      [
+        "National Defence Forces' Research Centre",
+        "Princeton"
+      ],
+      [
+        "Boy",
+        "Freedom Square"
+      ],
+      [
+        "Giselle",
+        "Tatlow"
+      ]
+    ],
+    "count": 205,
+    "create_time": 1754594603,
+    "update_time": 1754594603,
+    "_id": "doc-02bea33c749f53dc80e15317dc4a761f"
+  },
+  "doc-fc5b283fbbaf35db5f2a41c6c666e273": {
+    "relation_pairs": [
+      [
+        "General Smedley Butler",
+        "US Plots and Coup Leaders"
+      ],
+      [
+        "John F. Kennedy",
+        "Martin Luther King Jr."
+      ],
+      [
+        "\"New York Times'",
+        "\"Suzanne Daley '"
+      ],
+      [
+        "Corvair Club of America Members",
+        "General Motors"
+      ],
+      [
+        "Finland",
+        "United States"
+      ],
+      [
+        "Center for Science in the Public Interest (CSPI)",
+        "Michael Jacobson"
+      ],
+      [
+        "\"North American Free Trade Agreement (NAFTA)",
+        "\"Trans-Pacific Partnership (TPP)"
+      ],
+      [
+        "Corporate Crime Reporter",
+        "Russell Mokhiber"
+      ],
+      [
+        "Arthur Miller ",
+        "Federal Rules of Civil Procedures "
+      ],
+      [
+        "Advocates for Highway and Auto Safety",
+        "Center for Auto Safety"
+      ],
+      [
+        "Senator Boies Penrose",
+        "Warren Magnuson (D-WA)"
+      ],
+      [
+        "Child Labor Laws",
+        "Clarence E. Martin"
+      ],
+      [
+        "Elizabeth Warren ",
+        "Greg Sargent "
+      ],
+      [
+        "Nader's Citizen Groups",
+        "Ralph Nader"
+      ],
+      [
+        "\"North American Free Trade Agreement (NAFTA)",
+        "\"World Trade Organization (WTO)"
+      ],
+      [
+        "Uranium tailings",
+        "Virgin trees"
+      ],
+      [
+        "Dolores Heurta",
+        "United Farm Workers Union"
+      ],
+      [
+        "Nuclear Freeze Coalition",
+        "Randall Forsberg"
+      ],
+      [
+        "Concepcion Pedraja",
+        "White House"
+      ],
+      [
+        "Medicaid",
+        "Obamacare"
+      ],
+      [
+        "Children's safety ",
+        "Police officers "
+      ],
+      [
+        "Harvard Law School",
+        "powerlaw"
+      ],
+      [
+        "Harvard School of Public Health Studies",
+        "Medical Malpractice Research"
+      ],
+      [
+        "Edward Markey (D–MA)",
+        "_\"Audience Network \"_"
+      ],
+      [
+        "Seven Sisters",
+        "United States"
+      ],
+      [
+        "Abolition of Slavery",
+        "Civil War"
+      ],
+      [
+        "Early K. Moore",
+        "Everett C. Parker"
+      ],
+      [
+        "One Percent",
+        "United States"
+      ],
+      [
+        "TPP",
+        "US Taxpayers"
+      ],
+      [
+        "Blackwater Corporation",
+        "Nisour Square massacre"
+      ],
+      [
+        "AFL-CIO",
+        "William J. Clinton"
+      ],
+      [
+        "Eugene Debs",
+        "Mario Savio"
+      ],
+      [
+        "Four guards sentenced in Iraq shootings of 31 unarmed civilians ",
+        "Spencer S. Hsu "
+      ],
+      [
+        "Alfred Friendly ",
+        "PBS "
+      ],
+      [
+        "Michael Wines",
+        "New York Times"
+      ],
+      [
+        "Commission on Presidential Debates",
+        "Ross Perot"
+      ],
+      [
+        "47 U.S.C. § 307 ",
+        "Newton Minow "
+      ],
+      [
+        "Admiral Hyman Rickover",
+        "Pentagon and Medicare auditors and the Government Accountability Office (GAO) of Congress"
+      ],
+      [
+        "One Percenters",
+        "Wall Street"
+      ],
+      [
+        "Regulatory Uncertainty ",
+        "Stock Markets "
+      ],
+      [
+        "Civil Rights Movement",
+        "Everett C. Parker"
+      ],
+      [
+        "Civic Associations",
+        "Global Corporations"
+      ],
+      [
+        "Chevron",
+        "Chicago "
+      ],
+      [
+        "FOX News",
+        "Rush Limbaugh"
+      ],
+      [
+        "Democratic Party",
+        "Taft-Hartley Act"
+      ],
+      [
+        "Dow Chemical Company ",
+        "Public Citizen's Global Trade Watch "
+      ],
+      [
+        "Boeing",
+        "General Electric"
+      ],
+      [
+        "Congress",
+        "U.S. War Machine"
+      ],
+      [
+        "Robert Mercer",
+        "Senator Ted Cruz"
+      ],
+      [
+        "Farris Wilks and JoAnn Wilks",
+        "Senator Ted Cruz"
+      ],
+      [
+        "Cesar Chavez",
+        "Ferguson"
+      ],
+      [
+        "Margaret Radin ",
+        "Senator Elizabeth Warren "
+      ],
+      [
+        "Henry Wallace",
+        "Progressive Party (1948)"
+      ],
+      [
+        "democratic institutions",
+        "public airwaves"
+      ],
+      [
+        "Fairness Doctrine",
+        "Plutocrats"
+      ],
+      [
+        "Farmers' Populist Revolts",
+        "event"
+      ],
+      [
+        "Mikhail Gorbachev",
+        "Ronald Reagan"
+      ],
+      [
+        "Ralph Nader",
+        "_\"The Seventeen Traditions_ \""
+      ],
+      [
+        "Asia",
+        "South America"
+      ],
+      [
+        "Afghanistan Occupation",
+        "Military-Industrial Complex"
+      ],
+      [
+        "Al Qaeda",
+        "Samuel Alito"
+      ],
+      [
+        "Corvair Club of America",
+        "Corvair Parts"
+      ],
+      [
+        "Campaign finance reform advocates",
+        "corporate influence on politics"
+      ],
+      [
+        "Allegheny Airlines",
+        "Reuben Robertson"
+      ],
+      [
+        "Libya Invasions",
+        "Military-Industrial Complex"
+      ],
+      [
+        "One Percent",
+        "Oxfam"
+      ],
+      [
+        "President Obama ",
+        "Senator Elizabeth Warren "
+      ],
+      [
+        "United States",
+        "Winner-take-all system and two-party duopoly "
+      ],
+      [
+        "Cicero",
+        "Freedom"
+      ],
+      [
+        "Comcast/NBC Universal ",
+        "Proctor & Gamble "
+      ],
+      [
+        "NATO",
+        "United States"
+      ],
+      [
+        "Activism ",
+        "Ralph Nader"
+      ],
+      [
+        "British Monarchy",
+        "Continental Army"
+      ],
+      [
+        "62 People Own Same as Half the World ",
+        "Oxfam "
+      ],
+      [
+        "Action on Smoking and Health (ASH)",
+        "John Banzhaf"
+      ],
+      [
+        "Gun Control Movement",
+        "category"
+      ],
+      [
+        "Global Tech Index ",
+        "Tech Giants "
+      ],
+      [
+        "Frederick Douglass",
+        "Power concedes nothing without a demand"
+      ],
+      [
+        "Center for Science in the Public Interest (CSPI)",
+        "Thomas Graham"
+      ],
+      [
+        "Everett C. Parker",
+        "United Church of Christ"
+      ],
+      [
+        "The Federal Reserve",
+        "Wall Street"
+      ],
+      [
+        "Burger King",
+        "U.S. Chamber of Commerce"
+      ],
+      [
+        "Genuine Conservatives",
+        "US Sovereignty"
+      ],
+      [
+        "Celebration, Florida",
+        "Disney Corporation"
+      ],
+      [
+        "Citizens Summons",
+        "The People's Empowerment for Democracy Bill"
+      ],
+      [
+        "Albert Gore Jr.",
+        "The Climate Change Action Plan"
+      ],
+      [
+        "Jeb Bush",
+        "tax avoiders"
+      ],
+      [
+        "Congressional Districts",
+        "Traditional Organizations"
+      ],
+      [
+        "Admiral Hyman Rickover",
+        "U.S. Navy-owned shipyard"
+      ],
+      [
+        "Library of Congress",
+        "One Percenters"
+      ],
+      [
+        "Larry Ellison",
+        "Senator Marco Rubio"
+      ],
+      [
+        "Federal Communications Commission (FCC)",
+        "Noam Chomsky"
+      ],
+      [
+        "Federal Reserve ",
+        "Interest Rates "
+      ],
+      [
+        "Great Depression",
+        "John Maynard Keynes"
+      ],
+      [
+        "Bob La Follette",
+        "U.S. Senate"
+      ],
+      [
+        "350.org",
+        "Vermont"
+      ],
+      [
+        "Abraham Lincoln",
+        "American People"
+      ],
+      [
+        "Mario Cuomo",
+        "Sam Smith"
+      ],
+      [
+        "Exxon Mobil ",
+        "Exxon Mobil Accused of Misleading Public on Climate Change Risks "
+      ],
+      [
+        "Free Press",
+        "Robert W. McChesney"
+      ],
+      [
+        "Ireland",
+        "Pfizer"
+      ],
+      [
+        "public interest struggles",
+        "working families"
+      ],
+      [
+        "Defense Procurement ",
+        "Federal Reserve "
+      ],
+      [
+        "New York Times",
+        "William Safire"
+      ],
+      [
+        "Gilded Age",
+        "Senator Boies Penrose"
+      ],
+      [
+        "American Revolution ",
+        "East India Company "
+      ],
+      [
+        "Medicare",
+        "organization"
+      ],
+      [
+        "Carbon-Fiber Spikes ",
+        "Noah Carter "
+      ],
+      [
+        "Harry Kelber",
+        "Walmart"
+      ],
+      [
+        "Corporate Crime Database",
+        "House Judiciary Committee"
+      ],
+      [
+        "Banking Industry",
+        "Oil Industry"
+      ],
+      [
+        "Bloomberg",
+        "Matthew Philips"
+      ],
+      [
+        "Abolition of Slavery Movement",
+        "Women's Suffrage Movement"
+      ],
+      [
+        "Plutocrats",
+        "Politicians "
+      ],
+      [
+        "Blackwater Corporation",
+        "September 16, 2007 Massacre"
+      ],
+      [
+        "Civil Rights Movement",
+        "Rosa Parks"
+      ],
+      [
+        "Concepcion Picciotto",
+        "Joe A. Callaway Award for Civic Courage"
+      ],
+      [
+        "Fortune 500",
+        "Taco Bell"
+      ],
+      [
+        "Federal Communications Commission (FCC) Chairman Newton Minow ",
+        "pro-corporate party "
+      ],
+      [
+        "Citizens for Tax Justice (CTJ)",
+        "Robert McIntyre"
+      ],
+      [
+        "A Defense of Sugary Soda That Fizzled for Coke ",
+        "Editorial Board "
+      ],
+      [
+        "Concepcion Picciotto",
+        "Lafayette Square"
+      ],
+      [
+        "Housing Columnist",
+        "Kenneth R. Harvey"
+      ],
+      [
+        "Federal courts",
+        "budget cuts"
+      ],
+      [
+        "Chief Justice Roberts ",
+        "One Percenters "
+      ],
+      [
+        "Public Sentiment",
+        "Social Regulation"
+      ],
+      [
+        "Concepcion Pedraja",
+        "Joe A. Callaway Award for Civic Courage"
+      ],
+      [
+        "Europe",
+        "United States"
+      ],
+      [
+        "Lawyers ",
+        "Merry-Go-Round Agency "
+      ],
+      [
+        "Admiral Rickover's Recommendations To Improve Defense Procurement ",
+        "Federal Reserve "
+      ],
+      [
+        "Dr. Sidney M. Wolfe",
+        "Public Citizen"
+      ],
+      [
+        "George Farah's Book 'No Debate'",
+        "Walter Cronkite's Harvard University Speech"
+      ],
+      [
+        "Eugene Debs",
+        "United States"
+      ],
+      [
+        "One Percenters",
+        "Ronald Reagan"
+      ],
+      [
+        "Admiral Rickover",
+        "U.S. Government Accountability Office"
+      ],
+      [
+        "American Bar Association",
+        "Rush Limbaugh"
+      ],
+      [
+        "Ferguson",
+        "Rosa Parks"
+      ],
+      [
+        "Franklin Delano Roosevelt ",
+        "Theodore Dreiser "
+      ],
+      [
+        "Continental Army",
+        "General Washington"
+      ],
+      [
+        "O'Hare Airport",
+        "People from the slums of Chicago"
+      ],
+      [
+        "Jefferson ",
+        "Madison "
+      ],
+      [
+        "Labor Union Movement",
+        "Protest Movements"
+      ],
+      [
+        "Business Lobbying Industry",
+        "Political Action Committee Parties"
+      ],
+      [
+        "Naomi Wolf ",
+        "Revealed: how the FBI coordinated the crackdown on Occupy "
+      ],
+      [
+        "corporations ",
+        "pro-corporate party "
+      ],
+      [
+        "350.org",
+        "StepItUp"
+      ],
+      [
+        "AARP Magazine",
+        "ABC"
+      ],
+      [
+        "Occupational Safety & Health Administration",
+        "Richard Nixon"
+      ],
+      [
+        "Business Strategists",
+        "Democratic Party for Working Families"
+      ],
+      [
+        "Civil War",
+        "United States"
+      ],
+      [
+        "Big Business Regulation",
+        "category"
+      ],
+      [
+        "Cesar Chavez",
+        "Dolores Heurta"
+      ],
+      [
+        "Anti-Tobacco Movement",
+        "World Health Organization"
+      ],
+      [
+        "Drug Industry",
+        "Tobacco Industry"
+      ],
+      [
+        "Phil Donahue Show",
+        "Worst Pills, Best Pills"
+      ],
+      [
+        "Consumer Financial Protection Bureau, Federal Trade Commission, and states' attorneys general",
+        "Federal Communications Commission (FCC)"
+      ],
+      [
+        "Aviation Consumer Action Project (ACAP)",
+        "Paul Hudson"
+      ],
+      [
+        "FAIR",
+        "FCC"
+      ],
+      [
+        "democracy of minimums",
+        "plutocracy of maximums"
+      ],
+      [
+        "Republican Congress",
+        "Taft-Hartley Act"
+      ],
+      [
+        "Phillip Morris",
+        "Tobacco Industry"
+      ],
+      [
+        "American Transcendentalist ",
+        "Henry David Thoreau "
+      ],
+      [
+        "The People's Empowerment for Democracy Bill",
+        "Unions"
+      ],
+      [
+        "Great American Political Repair Manual ",
+        "Sam Smith"
+      ],
+      [
+        "FBI",
+        "One Percenters"
+      ],
+      [
+        "Center for Science in the Public Interest (CSPI)",
+        "Dr. Al Fritsch"
+      ],
+      [
+        "Descartes' Error",
+        "amasio"
+      ],
+      [
+        "Abby Goodnough",
+        "Communities in Flint"
+      ],
+      [
+        "Alaska Permanent Fund",
+        "Community Businesses"
+      ],
+      [
+        "Federal Communications Commission (FCC)",
+        "NBC, Fox, ABC, CBS"
+      ],
+      [
+        "One Percenters",
+        "Uncle Sam"
+      ],
+      [
+        "Iraq Invasion",
+        "Military-Industrial Complex"
+      ],
+      [
+        "Center for Science in the Public Interest (CSPI)",
+        "Nutrition Action"
+      ],
+      [
+        "Citizens United v. FEC",
+        "Noam Chomsky"
+      ],
+      [
+        "Everett C. Parker",
+        "WLBT TV"
+      ],
+      [
+        "District Courts",
+        "U.S. Supreme Court"
+      ],
+      [
+        "Bill McKibben",
+        "Middlebury College"
+      ],
+      [
+        "Dwight Eisenhower ",
+        "Woodrow Wilson "
+      ],
+      [
+        "Environmental Film Festival",
+        "Washington D.C."
+      ],
+      [
+        "plutocracy",
+        "ultra-rich"
+      ],
+      [
+        "Alaska Permanent Fund",
+        "oil companies"
+      ],
+      [
+        "abuse",
+        "progress"
+      ],
+      [
+        "Cayman Islands",
+        "Dow Chemical Company"
+      ],
+      [
+        "Harry Kelber",
+        "McDonald's"
+      ],
+      [
+        "Caregivers",
+        "People"
+      ],
+      [
+        "Military-Industrial Complex",
+        "Wall Street's Big Bankers"
+      ],
+      [
+        "Laura Nader",
+        "United States"
+      ],
+      [
+        "Federal Government ",
+        "Powell "
+      ],
+      [
+        "Nixon",
+        "U.S. Plutocracy "
+      ],
+      [
+        "Medicare ",
+        "United Health Care "
+      ],
+      [
+        "Matt Taibbi ",
+        "Rolling Stone"
+      ],
+      [
+        "Civil Rights Movement",
+        "category"
+      ],
+      [
+        "Apple ",
+        "Corvair Club of America Members "
+      ],
+      [
+        "Rules for Radicals ",
+        "Saul Alinsky"
+      ],
+      [
+        "Bloomberg",
+        "Oklahoma"
+      ],
+      [
+        "Economic Justice Movement",
+        "category"
+      ],
+      [
+        "Occupational Safety & Health Administration",
+        "Workplace Fatalities"
+      ],
+      [
+        "Benjamin Elgin",
+        "Bloomberg"
+      ],
+      [
+        "Nitrogen Oxide Emissions ",
+        "U.S. Environmental Standards "
+      ],
+      [
+        "Herman Daly ",
+        "The Daly News"
+      ],
+      [
+        "Export/Import Bank of the United States",
+        "OPIC"
+      ],
+      [
+        "NAFTA",
+        "TPP"
+      ],
+      [
+        "Fahrenheit 9/11 and Sicko",
+        "Michael Moore"
+      ],
+      [
+        "American Bar Association",
+        "American Cancer Society"
+      ],
+      [
+        "Kelcy L. Warren",
+        "Rick Perry"
+      ],
+      [
+        "Gabriel Thompson ",
+        "Margaret Mead"
+      ],
+      [
+        "Women's Right to Vote",
+        "category"
+      ],
+      [
+        "Benjamin Elgin Matthew Philips ",
+        "Big Oil "
+      ],
+      [
+        "Global Rich vs. Poor Chasm",
+        "President Franklin Roosevelt's New Deal"
+      ],
+      [
+        "One Percent",
+        "power"
+      ],
+      [
+        "Amy Goodman ",
+        "_\"Democracy Now_ \""
+      ],
+      [
+        "Conscience",
+        "amasio"
+      ],
+      [
+        "Harvard Law School",
+        "United States"
+      ],
+      [
+        "Broadcast Executives ",
+        "Merry-Go-Round Agency "
+      ],
+      [
+        "1872 Mining Act",
+        "Nick Rahall"
+      ],
+      [
+        "Al Gore",
+        "Earth in the Balance"
+      ],
+      [
+        "1872 Mining Act",
+        "United States"
+      ],
+      [
+        "350.org",
+        "Keystone Pipeline"
+      ],
+      [
+        "Communities in Flint",
+        "Power Structures"
+      ],
+      [
+        "Corvair Parts",
+        "Joan Clark Jr."
+      ],
+      [
+        "Barrick",
+        "Mineral Policy Institute"
+      ],
+      [
+        "NAFTA, WTO, and TPP",
+        "U.S. Big Business"
+      ],
+      [
+        "Gabriel Thompson",
+        "Sam Smith"
+      ],
+      [
+        "350.org",
+        "Bill McKibben"
+      ],
+      [
+        "Flint Water Crisis",
+        "event"
+      ],
+      [
+        "Henry Wallace",
+        "Progressive Party"
+      ],
+      [
+        "Global Corporations",
+        "United States Government"
+      ],
+      [
+        "American Revolution",
+        "Saul Alinsky"
+      ],
+      [
+        "Gary Ruskin",
+        "Wall Street Journal"
+      ],
+      [
+        "Anti-Tobacco Movement",
+        "New York Times"
+      ],
+      [
+        "Hans Dieter Pötsch ",
+        "Volkswagen "
+      ],
+      [
+        "National Security Threat ",
+        "Oklahoma Earthquakes "
+      ],
+      [
+        "McDonald's",
+        "U.S. Chamber of Commerce"
+      ],
+      [
+        "Democrats ",
+        "Republicans "
+      ],
+      [
+        "Concord Principles: An Agenda for a New Initiatory Democracy",
+        "Ralph Nader"
+      ],
+      [
+        "New York Times",
+        "Oklahoma Corporation Commission"
+      ],
+      [
+        "Hundreds of Specialized Associations",
+        "The U.S. Chamber of Commerce"
+      ],
+      [
+        "Matt Taibbi",
+        "Rolling Stone"
+      ],
+      [
+        "Rand Corporation",
+        "public schools"
+      ],
+      [
+        "IMF",
+        "World Bank"
+      ],
+      [
+        "criminal courts",
+        "police"
+      ],
+      [
+        "Chicago city aldermen ",
+        "Saul Alinsky"
+      ],
+      [
+        "AFL-CIO",
+        "Harry Kelber"
+      ],
+      [
+        "Preamble to the Constitution",
+        "Ralph Nader"
+      ],
+      [
+        "Centers for Disease Control",
+        "Hospital-Induced Infections"
+      ],
+      [
+        "Barack Obama",
+        "Harry Kelber"
+      ],
+      [
+        "Covington and Burling",
+        "Eric Holder"
+      ],
+      [
+        "criminal courts",
+        "prisons"
+      ],
+      [
+        "Senator Boies Penrose",
+        "The Platinum Age"
+      ],
+      [
+        "plutocracy",
+        "police"
+      ],
+      [
+        "Anti-Tobacco Movement",
+        "Tobacco Industry"
+      ],
+      [
+        "Anti-Tobacco Movement",
+        "Michael Pertschuk"
+      ],
+      [
+        "_\"60 Minutes\"_",
+        "_Frontline_"
+      ],
+      [
+        "Anti-Tobacco Movement",
+        "Michael Bloomberg"
+      ],
+      [
+        "FCC",
+        "One Percenters"
+      ],
+      [
+        "Everett C. Parker",
+        "U.S. Department of Agriculture (USDA)"
+      ],
+      [
+        "November 2014 elections",
+        "Service Employees International Union"
+      ],
+      [
+        "American people",
+        "Federal agencies"
+      ],
+      [
+        "Powell",
+        "World War II"
+      ],
+      [
+        "Eisenhower's Farewell Address",
+        "Military-Industrial Complex"
+      ],
+      [
+        "democracy of minimums",
+        "repression"
+      ],
+      [
+        "\"Federal Bureau of Investigation (FBI)",
+        "Wall Street"
+      ],
+      [
+        "One Percenters ",
+        "Texans Against Lawsuit Abuse "
+      ],
+      [
+        "Consumer Protection ",
+        "Ralph Nader"
+      ],
+      [
+        "Medicare",
+        "Social Security"
+      ],
+      [
+        "National Earthquake Information Center",
+        "Oklahoma"
+      ],
+      [
+        "Citizens Summons",
+        "Congress"
+      ],
+      [
+        "Civic Associations",
+        "Public Airwaves"
+      ],
+      [
+        "Air Pollution Reduction",
+        "Environmental Protection Agency"
+      ],
+      [
+        "Democracy",
+        "Meaning of Life"
+      ],
+      [
+        "Climate Justice Movement",
+        "category"
+      ],
+      [
+        "Jeffrey Immelt",
+        "President's Council on Jobs and Competitiveness"
+      ],
+      [
+        "United States",
+        "powerlaw"
+      ],
+      [
+        "Lockheed/Martin ",
+        "Military Contracts "
+      ],
+      [
+        "FCC",
+        "Fairness Doctrine"
+      ],
+      [
+        "Federal Trade Commission",
+        "Food and Drug Administration"
+      ],
+      [
+        "Child Labor Abolition",
+        "category"
+      ],
+      [
+        "Dr. Sidney M. Wolfe",
+        "Worst Pills, Best Pills"
+      ],
+      [
+        "Charities",
+        "Civic Associations"
+      ],
+      [
+        "Concord Principles: An Agenda for a New Initiatory Democracy",
+        "Henry Thoreau"
+      ],
+      [
+        "corporate crime",
+        "prisons"
+      ],
+      [
+        "Federal Appellate Court",
+        "WLBT"
+      ],
+      [
+        "Catherine Rampell",
+        "New York Times"
+      ],
+      [
+        "Harry Kelber",
+        "President William Clinton"
+      ],
+      [
+        "One Percenters ",
+        "Texas Legislature "
+      ],
+      [
+        "Social Security",
+        "organization"
+      ],
+      [
+        "Black Lives Matter",
+        "organization"
+      ]
+    ],
+    "count": 287,
+    "create_time": 1754598175,
+    "update_time": 1754598175,
+    "_id": "doc-fc5b283fbbaf35db5f2a41c6c666e273"
+  },
+  "doc-cb37b4dbaa6cfdf757c508a4f793c3c7": {
+    "relation_pairs": [
+      [
+        "Alex",
+        "Taylor"
+      ],
+      [
+        "Mixed Lateral Stroke\"<|\"The tremolo can be achieved through a combination of two opposing movements, specifically the mixed lateral stroke.",
+        "Tremolo"
+      ],
+      [
+        "Inventions",
+        "Pressure Touch"
+      ],
+      [
+        "Gieseking",
+        "Ravel"
+      ],
+      [
+        "Arm Weight",
+        "Finger Technique"
+      ],
+      [
+        "Clara Schumann",
+        "Hannover Municipal Conservatory"
+      ],
+      [
+        "Finger Exercises",
+        "Upper Clavicles"
+      ],
+      [
+        "finger exercises",
+        "pupil"
+      ],
+      [
+        "Chromatic Tone Progressions",
+        "The Pedal"
+      ],
+      [
+        "music composition",
+        "time signature"
+      ],
+      [
+        "Dynamic Force",
+        "Tonality"
+      ],
+      [
+        "Cruz",
+        "My Pupils"
+      ],
+      [
+        "\"Taylor \"<|\"Description not available in text.\"}",
+        "Alex "
+      ],
+      [
+        "Papillons (last section)",
+        "Robert Schumann"
+      ],
+      [
+        "Piano",
+        "World of Music"
+      ],
+      [
+        "\"Market Selloff \"<|\"The Federal Reserve's policy announcement is expected to impact investor confidence and market stability.\"}",
+        "Federal Reserve Policy Announcement "
+      ],
+      [
+        "Nonlegato",
+        "Portamento"
+      ],
+      [
+        "\"Metronomical Setting \"<|\"The Invention by Bach can be practiced with a metronomical setting to improve technique and develop musical skills.\")",
+        "Invention by Bach "
+      ],
+      [
+        "Composition ",
+        "Time "
+      ],
+      [
+        "Clara Schumann",
+        "Walter Gieseking"
+      ],
+      [
+        "Chapter II: The Student Begins Work",
+        "Lebert and Stark Instruction Book"
+      ],
+      [
+        "_fortissimo_",
+        "full-arm stroke"
+      ],
+      [
+        "arm",
+        "pupil"
+      ],
+      [
+        "Allemande",
+        "Bach"
+      ],
+      [
+        "II. TECHNIQUE THROUGH MENTAL WORK",
+        "RHYTHMICS, DYNAMICS, PEDAL AND OTHER PROBLEMS OF PIANO PLAYING"
+      ],
+      [
+        "Pupil ",
+        "Teacher "
+      ],
+      [
+        "Liszt",
+        "Ruberstein"
+      ],
+      [
+        "Beethoven's Sonata in C-sharp minor, Op. 27, No. 2, 3rd movement and Chopin's Polonaise in C-sharp minor, Op. 26, No. 1 ",
+        "Pedal Mechanism"
+      ],
+      [
+        "Ludwig van Beethoven",
+        "Prelude in D-major by Bach"
+      ],
+      [
+        "Metronome",
+        "Piano"
+      ],
+      [
+        "Greek",
+        "rhythmics"
+      ],
+      [
+        "Chopin",
+        "Chopin's Polonaise in C-sharp minor, Op. 26, No. 1"
+      ],
+      [
+        "harmonies",
+        "tonal degrees"
+      ],
+      [
+        "pianist",
+        "touch"
+      ],
+      [
+        "keys",
+        "pianist"
+      ],
+      [
+        "Sforzando Chord",
+        "Turn"
+      ],
+      [
+        "Bach",
+        "Invention in C Major"
+      ],
+      [
+        "Sonata in B-flat minor ",
+        "organ"
+      ],
+      [
+        "Taylor",
+        "The World of Music"
+      ],
+      [
+        "Papillons",
+        "Robert Schumann"
+      ],
+      [
+        "Hans von Bülow",
+        "composer"
+      ],
+      [
+        "B-flat minor, Op. 35, 3rd movement ",
+        "Chopin's Funeral March"
+      ],
+      [
+        "Damper",
+        "Pressure Touch"
+      ],
+      [
+        "F minor chord",
+        "Sonata"
+      ],
+      [
+        "French Suite VI",
+        "J.S. Bach"
+      ],
+      [
+        "Karl Leimer",
+        "Lebert and Stark"
+      ],
+      [
+        "Soechting",
+        "Tetzel"
+      ],
+      [
+        "Leggiero",
+        "Staccato"
+      ],
+      [
+        "Der heilige Franziskus",
+        "Liszt"
+      ],
+      [
+        "dance",
+        "poets and musicians"
+      ],
+      [
+        "Louis Köhler",
+        "organ"
+      ],
+      [
+        "Clara Schumann and Walter Gieseking",
+        "The Shortest Way to Pianistic Perfection"
+      ],
+      [
+        "Pedal Application",
+        "R. Schumann's Symphonic Etudes"
+      ],
+      [
+        "The Shortest Way to Pianistic Perfection",
+        "Walter Gieseking"
+      ],
+      [
+        "\"Brain Control \"<|\"Mental work relies on the brain's ability to control finger execution.\")",
+        "Mental Work "
+      ],
+      [
+        "Bach, Prelude in D-major",
+        "Beethoven, Sonata Op. 2, No. 1, Allegro"
+      ],
+      [
+        "Chopin's Etude, Op. 10, No. 3",
+        "pressure touch"
+      ],
+      [
+        "Beethoven",
+        "Sonata Op. 57"
+      ],
+      [
+        "metrical calculation",
+        "rhythmics"
+      ],
+      [
+        "Knuckle Stroke",
+        "Pressure Touch"
+      ],
+      [
+        "Metronome ",
+        "Pianist "
+      ],
+      [
+        "I. INTRODUCTION AND REFLECTION FOR THE MENTAL CONCEPTION OF THE ALLEMANDE FROM THE FRENCH SUITE IN E MAJOR BY BACH",
+        "PREFACE"
+      ],
+      [
+        "Metronome ",
+        "Teacher "
+      ],
+      [
+        "teacher",
+        "years of experience"
+      ],
+      [
+        "Caland",
+        "Klose"
+      ],
+      [
+        "World Athletics Championship",
+        "World Athletics Federation"
+      ],
+      [
+        "Carbon-Fiber Spikes\"<|\"Noah Carter used carbon-fiber spikes to enhance performance during the race.",
+        "Noah Carter"
+      ],
+      [
+        "\"Inner Warmth and Feeling \"<|\"Paying attention to tone lengths helps musicians improve their inner warmth and feeling.\")",
+        "Tone Lengths "
+      ],
+      [
+        "Piano",
+        "The Composer"
+      ],
+      [
+        "Allemande",
+        "French Suite in E Major by Bach"
+      ],
+      [
+        "harmonies",
+        "sonorous effect"
+      ],
+      [
+        "Exercise",
+        "Piano"
+      ],
+      [
+        "Music Composition",
+        "Score"
+      ],
+      [
+        "examination",
+        "pupil"
+      ],
+      [
+        "Finger Technique",
+        "Tetzel"
+      ],
+      [
+        "\"Motif \"<|\"The Invention by Bach features a motif that is repeated throughout the composition.\")",
+        "Invention by Bach "
+      ],
+      [
+        "instructor",
+        "pupil"
+      ],
+      [
+        "Eugene Tetzel",
+        "The Problem of Modern Pianoforte Technique"
+      ],
+      [
+        "Beethoven's Sonata in C-sharp minor, Op. 27, No. 2, 3rd movement",
+        "Polonaise in C-sharp minor, Op. 26, No. 1 by Chopin"
+      ],
+      [
+        "Treble staff",
+        "World of Music"
+      ],
+      [
+        "Metronome",
+        "Second"
+      ],
+      [
+        "100m Sprint Record\"<|\"Noah Carter set a new 100m sprint record at the World Athletics Championship.",
+        "Noah Carter"
+      ],
+      [
+        "French Suite in E Major by Bach",
+        "Hannover Municipal Conservatory"
+      ],
+      [
+        "Beethoven",
+        "Bülow"
+      ],
+      [
+        "Noah Carter",
+        "World Athletics Championship"
+      ],
+      [
+        "Fingers",
+        "Muscles"
+      ],
+      [
+        "Chopin",
+        "Pedal Mechanism"
+      ],
+      [
+        "French Suite in E Major by Bach",
+        "KARL LEIM"
+      ],
+      [
+        "metre",
+        "rhythmics"
+      ],
+      [
+        "Music Students ",
+        "Pupils "
+      ],
+      [
+        "Chopin's Florid Work",
+        "Continuous Pedalling"
+      ],
+      [
+        "minute and careful perfecting",
+        "pupil"
+      ],
+      [
+        "Declamatory Music",
+        "Pupil"
+      ],
+      [
+        "Ex.1: Sixths in sixteenth notes",
+        "Lebert and Stark Instruction Book"
+      ],
+      [
+        "impressions",
+        "touch"
+      ],
+      [
+        "composer",
+        "pupil"
+      ],
+      [
+        "instructor",
+        "keyboard"
+      ],
+      [
+        "Beethoven, Sonata Op. 49, No. 2 (2nd movement)",
+        "Ludwig van Beethoven"
+      ],
+      [
+        "Treble staff",
+        "Turn on G"
+      ],
+      [
+        "Muscles",
+        "The Pupil"
+      ],
+      [
+        "teacher",
+        "treatise"
+      ],
+      [
+        "Beethoven, Sonata Op. 2, No. 1, Allegro",
+        "Ludwig van Beethoven"
+      ],
+      [
+        "B major triad",
+        "sub-dominant tone"
+      ],
+      [
+        "Lebert",
+        "Piano School"
+      ],
+      [
+        "\"Cruz \"<|\"Description not available in text.\"}",
+        "Jordan "
+      ],
+      [
+        "100m Sprint Record",
+        "World Athletics Federation"
+      ],
+      [
+        "Muscular Tension ",
+        "Pianist \"<|\"A pianist experiences muscular tension when performing music."
+      ],
+      [
+        "Alex",
+        "Jordan"
+      ],
+      [
+        "Beethoven, Mozart, Haydn, Schubert",
+        "World of classical music"
+      ],
+      [
+        "etudes",
+        "pianists"
+      ],
+      [
+        "Beethoven",
+        "Beethoven's Sonata in C-sharp minor, Op. 27, No. 2, 3rd movement"
+      ],
+      [
+        "Jordan",
+        "Taylor"
+      ],
+      [
+        "Debussy",
+        "Gieseking"
+      ],
+      [
+        "General Hints on Touch",
+        "Reisenauer"
+      ],
+      [
+        "music composition",
+        "rhythmics"
+      ],
+      [
+        "Dynamics",
+        "Orchestral Music"
+      ],
+      [
+        "college of music",
+        "teacher"
+      ],
+      [
+        "Keyboard",
+        "The Pupil"
+      ],
+      [
+        "Eugene Tetzel",
+        "World Piano Pedagogy"
+      ],
+      [
+        "Dover Publications, Inc.",
+        "Theodore Presser Co."
+      ],
+      [
+        "_crescendo_",
+        "_decrescendo_"
+      ],
+      [
+        "\"Piano \"<|\"The left hand plays the piano in a specific way.\")",
+        "Left Hand "
+      ],
+      [
+        "Karl Leimer",
+        "Walter Gieseking"
+      ],
+      [
+        "Dominant seventh chord",
+        "F minor chord"
+      ],
+      [
+        "C major key signature",
+        "Lebert's Instruction Book, second volume"
+      ],
+      [
+        "Sonata Movement",
+        "The Composer"
+      ],
+      [
+        "Piano School",
+        "Stark"
+      ],
+      [
+        "chord tones",
+        "melodic thread"
+      ],
+      [
+        "dissonances",
+        "pedal vapor"
+      ],
+      [
+        "radius joint",
+        "touch"
+      ],
+      [
+        "fingers",
+        "keyboard"
+      ],
+      [
+        "Cotta Edition",
+        "G-major"
+      ],
+      [
+        "metrical calculation",
+        "units of time"
+      ],
+      [
+        "pianists",
+        "scales"
+      ],
+      [
+        "Diatonic Tone Progressions",
+        "The Pedal"
+      ],
+      [
+        "Hans von Bülow ",
+        "Phantasy in D minor, Mozart "
+      ],
+      [
+        "Breithaupt",
+        "Dr. Steinhausen"
+      ],
+      [
+        "\"Fluctuations \"<|\"The tone C-sharp down to E′ has fluctuations that are important for the musician to notice.\")",
+        "Tones C-sharp Down to E′ "
+      ],
+      [
+        "Cotta Edition",
+        "Ludwig van Beethoven"
+      ],
+      [
+        "Haydn",
+        "Sonatas"
+      ],
+      [
+        "intelligent and talented pupils",
+        "renowned pedagogues"
+      ],
+      [
+        "Treble Staff",
+        "Turn on F"
+      ],
+      [
+        "Portamento",
+        "Syncopated Pedalling"
+      ],
+      [
+        "\"Cantilena Style \"<|\"Chords E G-sharp B are associated with the Cantilena style due to their emphasis on absolute tone lengths.\")",
+        "Chords E G-sharp B "
+      ],
+      [
+        "musical import",
+        "piece"
+      ],
+      [
+        "Clavichord",
+        "Piano"
+      ],
+      [
+        "Metronome",
+        "Music Composition"
+      ],
+      [
+        "Köhler's Pedal Treatise",
+        "Pedal Mechanism"
+      ],
+      [
+        "Beethoven",
+        "World of Music"
+      ],
+      [
+        "Piano",
+        "Ruberstein"
+      ],
+      [
+        "Agogic Hold",
+        "Declaratory Music"
+      ],
+      [
+        "music",
+        "pupil"
+      ],
+      [
+        "Pupils ",
+        "Teacher "
+      ],
+      [
+        "Conductor",
+        "Orchestras"
+      ],
+      [
+        "Chopin's Funeral March",
+        "organ"
+      ],
+      [
+        "Beethoven Symphonies",
+        "Hans von Bülow"
+      ],
+      [
+        "Breithaupt",
+        "Tempo"
+      ],
+      [
+        "Bach",
+        "Two-part Invention"
+      ],
+      [
+        "Beethoven, Sonata Op. 31, No. 1, Rondo",
+        "Ludwig van Beethoven"
+      ],
+      [
+        "Piano Concerto in E flat major, Beethoven ",
+        "Tempo Rubato "
+      ],
+      [
+        "Dynamics ",
+        "Student "
+      ],
+      [
+        "piano",
+        "pupil"
+      ],
+      [
+        "J. S. Bach",
+        "Three-Part Invention"
+      ],
+      [
+        "Debussy's 'Children's Corner'",
+        "Gieseking"
+      ],
+      [
+        "Tokyo",
+        "World Athletics Championship"
+      ],
+      [
+        "Broken Chord of F Minor",
+        "Dominant Seventh Chord"
+      ],
+      [
+        "Bach's Music Pieces",
+        "Piano Instrument"
+      ],
+      [
+        "Cadenza ",
+        "Concert Grand "
+      ],
+      [
+        "Bach",
+        "Karl Leimer"
+      ],
+      [
+        "Ph. E. Bach",
+        "staccato"
+      ],
+      [
+        "Carbon-Fiber Spikes",
+        "Noah Carter"
+      ],
+      [
+        "Beethoven",
+        "Sonata in F Minor, Op. 2, No. 1"
+      ],
+      [
+        "Beethoven",
+        "Pedal Mechanism"
+      ],
+      [
+        "100m Sprint Record",
+        "Noah Carter"
+      ],
+      [
+        "\"Measures 26 and 27 \"<|\"Tones C-sharp down to E′ are used in Measures 26 and 27 as part of the parallel chord location.\")",
+        "Tones C-sharp Down to E′ "
+      ],
+      [
+        "Mode of Touch ",
+        "Pressure Playing \"<|\"Pressure playing is a mode of touch that involves applying pressure to keys on an instrument."
+      ],
+      [
+        "brain",
+        "ear"
+      ],
+      [
+        "Arm Swing",
+        "arpeggios"
+      ],
+      [
+        "Agoic Changes",
+        "Riemann"
+      ],
+      [
+        "CONTENTS",
+        "RHYTHMICS, DYNAMICS, PEDAL AND OTHER PROBLEMS OF PIANO PLAYING"
+      ],
+      [
+        "Exercise",
+        "Lebert"
+      ],
+      [
+        "Fermate",
+        "Rhythm"
+      ],
+      [
+        "Exercise",
+        "Stark"
+      ],
+      [
+        "Deppe",
+        "free fall"
+      ],
+      [
+        "Beethoven",
+        "Walter Gieseking"
+      ],
+      [
+        "degree",
+        "organ"
+      ],
+      [
+        "Lebert",
+        "Stark"
+      ],
+      [
+        "Phantasy in D minor, Mozart ",
+        "Tempo Rubato "
+      ],
+      [
+        "Maelzel",
+        "Metronome"
+      ],
+      [
+        "full-arm stroke",
+        "pressure touch"
+      ],
+      [
+        "pupil",
+        "teacher"
+      ],
+      [
+        "Finger \"<|\"The key is played using the finger, which is an instrument used to produce tone.",
+        "Key "
+      ],
+      [
+        "Middle C",
+        "Sixteenth Note"
+      ],
+      [
+        "Köhler's Pedal Treatise",
+        "Louis Köhler"
+      ],
+      [
+        "Lebert and Stark",
+        "Walter Gieseking"
+      ],
+      [
+        "Eighth Notes",
+        "Sixteenth Note"
+      ],
+      [
+        "Allegro",
+        "Tempo"
+      ],
+      [
+        "Music",
+        "Pupil"
+      ],
+      [
+        "Fingers",
+        "Keyboard"
+      ]
+    ],
+    "count": 199,
+    "create_time": 1754604524,
+    "update_time": 1754604524,
+    "_id": "doc-cb37b4dbaa6cfdf757c508a4f793c3c7"
+  },
+  "doc-f2b583a30b51f0a3aeb5b909d70cedae": {
+    "relation_pairs": [
+      [
+        "semen analysis",
+        "sperm count"
+      ],
+      [
+        "Hypogonadism",
+        "Testosterone"
+      ],
+      [
+        "Genetic Problem ",
+        "Polycystic Kidney Disease "
+      ],
+      [
+        "\"Stroke\">",
+        "Neurological Disorder "
+      ],
+      [
+        "gonadotropin-releasing hormone (GnRH) ",
+        "pituitary gland "
+      ],
+      [
+        "Centers for Disease Control and Prevention",
+        "United States"
+      ],
+      [
+        "George",
+        "IUI (Intrauterine Insemination)"
+      ],
+      [
+        "IVF cycle ",
+        "pregnancy "
+      ],
+      [
+        "Columbia University",
+        "World Health Organization"
+      ],
+      [
+        "Infertility Workup ",
+        "Male Treatments "
+      ],
+      [
+        "hamster egg test",
+        "sperm penetration assay"
+      ],
+      [
+        "\"Testicle(s)",
+        "Cryptorchidism"
+      ],
+      [
+        "World Athletics Championship",
+        "couples facing infertility"
+      ],
+      [
+        "\"Mumps \">",
+        "Infection "
+      ],
+      [
+        "\"Medical History \">",
+        "Healthcare Decisions "
+      ],
+      [
+        "DHEA",
+        "Testosterone"
+      ],
+      [
+        "Diabetes",
+        "Low Testosterone"
+      ],
+      [
+        "Pituitary Tumors",
+        "Testicular Cancer"
+      ],
+      [
+        "National Research Council",
+        "World Health Organization"
+      ],
+      [
+        "antibodies",
+        "semen culture"
+      ],
+      [
+        "\"Premature Labor \">",
+        "Pregnancy Complications "
+      ],
+      [
+        "Prostate Cancer",
+        "Testosterone Supplements"
+      ],
+      [
+        "Federal Reserve",
+        "Pfizer"
+      ],
+      [
+        "Alex",
+        "Clomiphene Citrate"
+      ],
+      [
+        "\"Congenital Abnormalities \">",
+        "Genetic Disorders "
+      ],
+      [
+        "Fertility ",
+        "Testosterone "
+      ],
+      [
+        "menopause",
+        "telomeres"
+      ],
+      [
+        "\"Sexual Desire \">",
+        "Psychological Factors "
+      ],
+      [
+        "doctor",
+        "urethral opening"
+      ],
+      [
+        "Columbia University",
+        "Male Reproductive Center of Columbia University/New York Presbyterian Hospital"
+      ],
+      [
+        "Epididymis ",
+        "Semen "
+      ],
+      [
+        "Columbia University",
+        "author"
+      ],
+      [
+        "Maggie",
+        "Norm"
+      ],
+      [
+        "\"Prolactinoma \">",
+        "Genetic Disorders "
+      ],
+      [
+        "Assisted Reproductive Technology",
+        "Vasectomy Reversal"
+      ],
+      [
+        "Reproductive Health ",
+        "Undescended Testicles "
+      ],
+      [
+        "Aging ",
+        "Infertility "
+      ],
+      [
+        "\"Physical Examination \">",
+        "Healthcare Decisions "
+      ],
+      [
+        "Nerve Damage ",
+        "Prostate Surgery "
+      ],
+      [
+        "male fetus ",
+        "testes "
+      ],
+      [
+        "Harry Fisch",
+        "New York Center for Human Sexuality/Columbia University/New York Presbyterian Hospital"
+      ],
+      [
+        "Botched Vasectomy Reversal",
+        "IVF Cycles"
+      ],
+      [
+        "American Urological Association",
+        "Infertility Treatment"
+      ],
+      [
+        "Sam ",
+        "Viagra "
+      ],
+      [
+        "\"Testicle(s)",
+        "Epididymis"
+      ],
+      [
+        "Fallopian Tubes ",
+        "IVF"
+      ],
+      [
+        "Erik and Kris",
+        "Thanksgiving"
+      ],
+      [
+        "\"Kallmann Syndrome \">",
+        "Pituitary Gland "
+      ],
+      [
+        "\"IVF (In Vitro Fertilization)",
+        "Sperm Retrieval"
+      ],
+      [
+        "\"Sperm \">",
+        "Fertility Functions "
+      ],
+      [
+        "George",
+        "Lester"
+      ],
+      [
+        "prostate gland",
+        "ultrasound"
+      ],
+      [
+        "fetus ",
+        "woman "
+      ],
+      [
+        "A. M. Matsumoto ",
+        "E. C. Tsai "
+      ],
+      [
+        "testicular cancer",
+        "varicocele"
+      ],
+      [
+        "Heart Disease",
+        "cholesterol level"
+      ],
+      [
+        "Erik",
+        "Kris"
+      ],
+      [
+        "\"PROSTATE \"<",
+        "George"
+      ],
+      [
+        "\"Clomid Therapy\">",
+        "Fertility Issues "
+      ],
+      [
+        "Infertility Industry",
+        "Reproductive Health "
+      ],
+      [
+        "Dr. Fisch",
+        "TURED (Transurethral Resection of the Ejaculatory Ducts)"
+      ],
+      [
+        "Norm ",
+        "physical problem"
+      ],
+      [
+        "hypothalamus ",
+        "pituitary gland "
+      ],
+      [
+        "Dr. Fisch",
+        "Erik"
+      ],
+      [
+        "Hypogonadism",
+        "Testosterone Replacement Therapy"
+      ],
+      [
+        "diagnostic tests ",
+        "woman "
+      ],
+      [
+        "GnRH",
+        "Hypothalamus"
+      ],
+      [
+        "George",
+        "Shawna"
+      ],
+      [
+        "\"Penile Prosthesis\">",
+        "Erectile Dysfunction "
+      ],
+      [
+        "Author",
+        "Book"
+      ],
+      [
+        "Alcoholism ",
+        "Diabetes "
+      ],
+      [
+        "\"Retroperitoneal Fibrosis\">",
+        "Genetic Disorders "
+      ],
+      [
+        "IVF",
+        "Katie"
+      ],
+      [
+        "genetic machinery",
+        "telomeres"
+      ],
+      [
+        "cancer ",
+        "prostate-specific antigen (PSA) "
+      ],
+      [
+        "Embryo ",
+        "Polycystic Kidney Disease "
+      ],
+      [
+        "\"Male Biological Clock \">",
+        "Fertility Issues "
+      ],
+      [
+        "The Male Biological Clock ",
+        "Viagra "
+      ],
+      [
+        "Norm",
+        "Viagra"
+      ],
+      [
+        "Ephedra",
+        "Viagra Generation"
+      ],
+      [
+        "Harry Fisch",
+        "Male Biological Clock Book"
+      ],
+      [
+        "Clomid",
+        "Murray"
+      ],
+      [
+        "\"Public Health Issue\">",
+        "Community Health "
+      ],
+      [
+        "morphology",
+        "motility"
+      ],
+      [
+        "Sperm ",
+        "Testicle"
+      ],
+      [
+        "Steve",
+        "Testosterone Replacement Therapy"
+      ],
+      [
+        "Obesity ",
+        "Varicoceles "
+      ],
+      [
+        "The New England Journal of Medicine ",
+        "W. B. Saunders Company "
+      ],
+      [
+        "Erectile Dysfunction Treatment",
+        "Nitrate-Containing Medication"
+      ],
+      [
+        "\"Prostate Gland \">",
+        "Reproductive Functions "
+      ],
+      [
+        "cell division",
+        "telomeres"
+      ],
+      [
+        "Doctor",
+        "Semen Sample"
+      ],
+      [
+        "foreskin",
+        "penis"
+      ],
+      [
+        "Heart Disease",
+        "Hypogonadism"
+      ],
+      [
+        "testicles",
+        "woman"
+      ],
+      [
+        "\"Sexually Transmitted Diseases\">",
+        "Infectious Disease "
+      ],
+      [
+        "IVF Cycles",
+        "Sperm Extraction Procedure "
+      ],
+      [
+        "Andropause",
+        "author"
+      ],
+      [
+        "Harry Fisch, M.D.",
+        "The Silent Epidemic"
+      ],
+      [
+        "infection",
+        "white cells"
+      ],
+      [
+        "\"Puberty\">",
+        "Reproductive Development "
+      ],
+      [
+        "Hormonal Irregularities",
+        "Over-the-Counter Steroids"
+      ],
+      [
+        "Jason",
+        "Testosterone Therapy"
+      ],
+      [
+        "Sperm ",
+        "Testicle "
+      ],
+      [
+        "man",
+        "sperm"
+      ],
+      [
+        "AndroGel ",
+        "Testosterone Pills"
+      ],
+      [
+        "digital rectal exam",
+        "prostate gland"
+      ],
+      [
+        "Katie",
+        "PSA Test"
+      ],
+      [
+        "\"Seminal Vesicles \">",
+        "Reproductive Functions "
+      ],
+      [
+        "\"Polycystic Ovary Syndrome (PCOS)\">",
+        "Hormone Imbalance"
+      ],
+      [
+        "George",
+        "SEMEN VESICLES "
+      ],
+      [
+        "IVF",
+        "IVF Clinic"
+      ],
+      [
+        "Alex",
+        "IVF"
+      ],
+      [
+        "\"Insulin Resistance\">",
+        "Metabolic Issues "
+      ],
+      [
+        "Alex",
+        "Sperm Count Test"
+      ],
+      [
+        "Jason",
+        "World"
+      ],
+      [
+        "The Male Biological Clock",
+        "Women's Ovaries Stopping Egg Production at Menopause"
+      ],
+      [
+        "GIFT",
+        "IVF"
+      ],
+      [
+        "Erik",
+        "IVF Cycles"
+      ],
+      [
+        "\"Luvox \">",
+        "Anxiety Disorder "
+      ],
+      [
+        "Fertility Issues ",
+        "Impotence "
+      ],
+      [
+        "Benign Prostate Enlargement",
+        "Prostate Cancer"
+      ],
+      [
+        "\"Rectal Examination\">",
+        "Diagnostic Procedure "
+      ],
+      [
+        "\"Mental Retardation \">",
+        "Intellectual Disability "
+      ],
+      [
+        "\"Libido \">",
+        "Hormone Imbalance "
+      ],
+      [
+        "Low Sperm Count ",
+        "Testicular Cancer "
+      ],
+      [
+        "hormonal cascades",
+        "telomeres"
+      ],
+      [
+        "\"Retrograde Ejaculation \">",
+        "Sexual Performance "
+      ],
+      [
+        "Couples Therapy",
+        "Therapist"
+      ],
+      [
+        "Conventional Wisdom Holding That Men Can Father Children as Easily at 75 as 25",
+        "Stories of People Such as Saul Bellow and Tony Randall Becoming Fathers at Older Ages"
+      ],
+      [
+        "Jason",
+        "Testosterone Replacement Therapy"
+      ],
+      [
+        "Paxil ",
+        "erectile dysfunction "
+      ],
+      [
+        "\"Gonadotropin-releasing hormone (GnRH)",
+        "Clomid"
+      ],
+      [
+        "\"Sentinel Birth Defects\">",
+        "Fertility Issues "
+      ],
+      [
+        "Dr. Carl Olsson",
+        "Harry Fisch"
+      ],
+      [
+        "Sperm Extraction Procedure ",
+        "Vasoepididymostomy"
+      ],
+      [
+        "Erectile Dysfunction",
+        "Sedentary lifestyle"
+      ],
+      [
+        "Wheat ",
+        "White Flours "
+      ],
+      [
+        "Public Awareness ",
+        "Reproductive Health "
+      ],
+      [
+        "Prostate Gland",
+        "Vas Deferens"
+      ],
+      [
+        "Hypogonadism",
+        "Pituitary Gland Tumors"
+      ],
+      [
+        "Infertility Workup ",
+        "Testicular Cancer "
+      ],
+      [
+        "\"Reproductive Organs \">",
+        "Biological Process "
+      ],
+      [
+        "Levitra ",
+        "Vacuum Devices "
+      ],
+      [
+        "Infertility Industry",
+        "Semen Analysis"
+      ],
+      [
+        "Bladder",
+        "Urethra"
+      ],
+      [
+        "IVF (In Vitro Fertilization)",
+        "Testicular Cancer "
+      ],
+      [
+        "100m Sprint Record",
+        "Noah Carter"
+      ],
+      [
+        "Abdominal Fat ",
+        "Low Testosterone"
+      ],
+      [
+        "Murray",
+        "World Health Organization"
+      ],
+      [
+        "Fruits and Vegetables ",
+        "High-Fiber Cereal "
+      ],
+      [
+        "A. Morgentaler ",
+        "E. L. Rhoden "
+      ],
+      [
+        "Dr. Larry Lipshultz",
+        "Harry Fisch"
+      ],
+      [
+        "Hydrocele",
+        "Varicocele"
+      ],
+      [
+        "Alex",
+        "Katie"
+      ],
+      [
+        "Myths About Male Infertility and Sexuality",
+        "The Male Biological Clock"
+      ],
+      [
+        "Antibiotics",
+        "Todd"
+      ],
+      [
+        "Alex",
+        "Prostate Cancer"
+      ],
+      [
+        "\"Levator Ani Muscle\">",
+        "Pelvic Floor Muscles "
+      ],
+      [
+        "male biological clock ",
+        "physical problem"
+      ],
+      [
+        "IVF (In Vitro Fertilization)",
+        "Infertility Workup "
+      ],
+      [
+        "Cialis ",
+        "Penile Implants "
+      ],
+      [
+        "Alex's frustration and observant nature",
+        "Taylor's authoritarian certainty "
+      ],
+      [
+        "Diabetes ",
+        "Testosterone Therapy "
+      ],
+      [
+        "biological clock",
+        "chronological age"
+      ],
+      [
+        "prostate gland",
+        "woman"
+      ],
+      [
+        "Author",
+        "Suggestions"
+      ],
+      [
+        "Epididymis",
+        "Sperm "
+      ],
+      [
+        "Infertility Clinic",
+        "Todd"
+      ],
+      [
+        "\"Prolactin\">",
+        "Hormone Regulation "
+      ],
+      [
+        "\"Klinefelter Syndrome \">",
+        "Genetic Disorders "
+      ],
+      [
+        "HRT",
+        "Testosterone Supplements"
+      ],
+      [
+        "\"Michael (Varicoceles)\">",
+        "Fertility Issues "
+      ],
+      [
+        "Antibiotics",
+        "Enterococcus Bacteria"
+      ],
+      [
+        "men",
+        "sperm"
+      ],
+      [
+        "Noah Carter",
+        "carbon-fiber spikes"
+      ],
+      [
+        "Harry Fisch",
+        "Male Reproductive Center of Columbia University/New York Presbyterian Hospital"
+      ],
+      [
+        "\"Marfan Syndrome \">",
+        "Genetic Disorders "
+      ],
+      [
+        "Shawna",
+        "TURED (Transurethral Resection of the Ejaculatory Ducts)"
+      ],
+      [
+        "erection ",
+        "penis "
+      ],
+      [
+        "Reader",
+        "Suggestions"
+      ],
+      [
+        "\"Nitric Oxide\">",
+        "Vasodilation "
+      ],
+      [
+        "Donor Sperm",
+        "Sperm Bank"
+      ],
+      [
+        "Infertility",
+        "Testicular Cancer"
+      ],
+      [
+        "Cheryl ",
+        "Harold "
+      ],
+      [
+        "Jane",
+        "Jason"
+      ],
+      [
+        "Gel Form of Testosterone ",
+        "Patch Form of Testosterone "
+      ],
+      [
+        "D. Sharlip ",
+        "Medscape Urology "
+      ],
+      [
+        "Anafranil ",
+        "erectile dysfunction "
+      ],
+      [
+        "prostate gland",
+        "vas deferens"
+      ],
+      [
+        "Genetic Problem ",
+        "Hemophilia A "
+      ],
+      [
+        "Embryo ",
+        "Marfan Syndrome "
+      ],
+      [
+        "Hypogonadism",
+        "Undescended Testicles"
+      ],
+      [
+        "\"Prostate Enlargement\">",
+        "Benign Prostatic Hyperplasia (BPH) "
+      ],
+      [
+        "Abdominal Fat",
+        "Low Testosterone"
+      ],
+      [
+        "\"Rectal Exams \">",
+        "Healthcare Decisions "
+      ],
+      [
+        "\"Mind-Body Connection \">",
+        "Psychological Factors "
+      ],
+      [
+        "Fallopian Tube ",
+        "Vagina "
+      ],
+      [
+        "adolescence",
+        "telomeres"
+      ],
+      [
+        "Recreational Drugs ",
+        "Semen "
+      ],
+      [
+        "Infertility Industry",
+        "Medications"
+      ],
+      [
+        "antibodies",
+        "cervical mucus penetration test"
+      ],
+      [
+        "\"Ejaculatory Ducts \">",
+        "Reproductive Organs "
+      ],
+      [
+        "erectile dysfunction ",
+        "premature ejaculation "
+      ],
+      [
+        "\"Lipid Profiles\">",
+        "Heart Health "
+      ],
+      [
+        "fertility clinic",
+        "man"
+      ],
+      [
+        "Infertility Epidemic ",
+        "Male Biological Clock"
+      ],
+      [
+        "\"Pituitary Gland \">",
+        "Endocrine Regulation "
+      ],
+      [
+        "\"Jason (Testosterone Therapy)\">",
+        "Hormone Imbalance "
+      ],
+      [
+        "Donor Sperm",
+        "Pregnancy Success Rate"
+      ],
+      [
+        "Prostate Cancer",
+        "Testosterone Replacement Therapy"
+      ],
+      [
+        "Genetic Problem ",
+        "Marfan Syndrome "
+      ],
+      [
+        "epididymis",
+        "vas deferens"
+      ],
+      [
+        "\"Peyronie's Disease \">",
+        "Genetic Disorders "
+      ],
+      [
+        "20 percent of male population",
+        "Varicoceles in general population"
+      ],
+      [
+        "Infertility Epidemic ",
+        "Varicocele "
+      ],
+      [
+        "\"Reproductive Tract \">",
+        "Fertility Functions "
+      ],
+      [
+        "Columbia University Medical Center of New York Presbyterian Hospital",
+        "Harry Fisch"
+      ],
+      [
+        "\"Masturbation\">",
+        "Sexual Health "
+      ],
+      [
+        "Butter ",
+        "Liquid Oils "
+      ],
+      [
+        "Taylor's authoritarian certainty ",
+        "The Device "
+      ],
+      [
+        "Hydrocele ",
+        "Varicocele "
+      ],
+      [
+        "\"Hormone Imbalance\">",
+        "Fertility Issues "
+      ],
+      [
+        "\"Menopause\">",
+        "Hormone Imbalance"
+      ],
+      [
+        "LH ",
+        "Pituitary Gland "
+      ],
+      [
+        "J. G. Buckwalter ",
+        "S. Bhasin "
+      ],
+      [
+        "\"Stroke\">",
+        "Public Health Issue "
+      ],
+      [
+        "American Fertility Association",
+        "Harry Fisch"
+      ],
+      [
+        "Fallopian Tubes",
+        "GIFT/ZIFT"
+      ],
+      [
+        "Cysts ",
+        "Ovaries "
+      ],
+      [
+        "Couples Therapy",
+        "Fertility Problems"
+      ],
+      [
+        "Margaret",
+        "Norm"
+      ],
+      [
+        "Adrenaline ",
+        "Erectile Dysfunction "
+      ],
+      [
+        "Androstenedione",
+        "Mark McGwire"
+      ],
+      [
+        "Erectile Dysfunction ",
+        "Smoking "
+      ],
+      [
+        "anxiety ",
+        "psychological dimension"
+      ],
+      [
+        "Luvox ",
+        "premature ejaculation "
+      ],
+      [
+        "Murray ",
+        "Varicocele "
+      ],
+      [
+        "Andropause ",
+        "Hormone Imbalance"
+      ],
+      [
+        "Enterococcus Bacteria",
+        "Todd"
+      ],
+      [
+        "Diabetes",
+        "Hormonal Irregularities"
+      ],
+      [
+        "\"Cushing's Syndrome\">",
+        "Hormone Imbalance"
+      ],
+      [
+        "Low Testosterone",
+        "Varicoceles"
+      ],
+      [
+        "Distended Veins in the Testicles",
+        "Testicular Cancer"
+      ],
+      [
+        "fertility clinic",
+        "prostate gland"
+      ],
+      [
+        "Harold ",
+        "Intimacy "
+      ],
+      [
+        "\"Nalgene \">",
+        "Product Brand "
+      ],
+      [
+        "fertilization",
+        "sperm penetration assay"
+      ],
+      [
+        "Urologic Microsurgeon",
+        "Varicocele Surgery"
+      ],
+      [
+        "Zoloft ",
+        "premature ejaculation "
+      ],
+      [
+        "Murray ",
+        "Varicocele Diagnosis "
+      ],
+      [
+        "\"IVF (In Vitro Fertilization)\">",
+        "Pituitary Gland "
+      ],
+      [
+        "Levitra ",
+        "Viagra "
+      ],
+      [
+        "blood supply ",
+        "nerve damage "
+      ],
+      [
+        "Hormone Shots",
+        "IUI (Intrauterine Insemination)"
+      ],
+      [
+        "Semen Analysis",
+        "Testosterone Level"
+      ],
+      [
+        "IVF Cycles",
+        "Kris"
+      ],
+      [
+        "Allen Pavilion",
+        "Harry Fisch"
+      ],
+      [
+        "fetus ",
+        "interventions "
+      ],
+      [
+        "Embryo ",
+        "Hemophilia A "
+      ],
+      [
+        "\"PSA (Prostate-Specific Antigen) \">",
+        "Cancer Detection "
+      ],
+      [
+        "Norm",
+        "Viagra Generation"
+      ],
+      [
+        "\"Sterility \">",
+        "Fertility Issues "
+      ],
+      [
+        "Interest Rates",
+        "Regulatory Uncertainty"
+      ],
+      [
+        "\"Medications\">",
+        "Pharmaceutical Industry "
+      ],
+      [
+        "FSH ",
+        "Pituitary Gland "
+      ],
+      [
+        "Cruz's vision of control and order ",
+        "Rebellion against Cruz's vision"
+      ],
+      [
+        "\"Premature Ejaculation \">",
+        "Sexual Performance "
+      ],
+      [
+        "Prozac ",
+        "erectile dysfunction "
+      ],
+      [
+        "\"Sexual Dysfunction \">",
+        "Reproductive Health "
+      ],
+      [
+        "Clomid ",
+        "Murray"
+      ],
+      [
+        "Low Testosterone",
+        "Metabolic Syndrome "
+      ],
+      [
+        "Kris",
+        "World"
+      ],
+      [
+        "Infertility Clinic",
+        "Katie"
+      ],
+      [
+        "Book",
+        "Publisher"
+      ],
+      [
+        "\"Hypospadias \">",
+        "Genetic Disorders "
+      ],
+      [
+        "antibodies",
+        "intrauterine insemination (IUI)"
+      ],
+      [
+        "\"Sickle Cell Disease\">",
+        "Genetic Disorders "
+      ],
+      [
+        "Energy ",
+        "Muscle Strength "
+      ],
+      [
+        "\"Levitra\">",
+        "Erectile Dysfunction "
+      ],
+      [
+        "Nitric Oxide ",
+        "Penile Injections "
+      ],
+      [
+        "hamster egg test",
+        "intrauterine insemination"
+      ],
+      [
+        "\"Mark McGwire\">",
+        "Professional Baseball Player "
+      ],
+      [
+        "100m Sprint Record",
+        "World Athletics Federation"
+      ],
+      [
+        "Diabetes ",
+        "Infertility Epidemic "
+      ],
+      [
+        "Nietzsche",
+        "couples facing infertility"
+      ],
+      [
+        "\"Radiation Therapy \">",
+        "Cancer Treatment "
+      ],
+      [
+        "Pfizer",
+        "Viagra"
+      ],
+      [
+        "Amphetamine Analogues",
+        "Caffeine"
+      ],
+      [
+        "\"Penile Implants \">",
+        "Erectile Dysfunction "
+      ],
+      [
+        "Alex",
+        "Donor Sperm"
+      ],
+      [
+        "digital rectal examination (DRE)",
+        "ultrasound technology"
+      ],
+      [
+        "Sperm",
+        "Testicular Cancer"
+      ],
+      [
+        "epididymis ",
+        "vasectomy "
+      ],
+      [
+        "\"McGwire \">",
+        "Professional Sports "
+      ],
+      [
+        "Embryo ",
+        "Sperm "
+      ],
+      [
+        "Hormonal Irregularities",
+        "Seamen Analysis"
+      ],
+      [
+        "IVF (In Vitro Fertilization)",
+        "Shawna"
+      ],
+      [
+        "New York ",
+        "Oxford University Press "
+      ],
+      [
+        "\"Prostate Cancer\">",
+        "Disease "
+      ],
+      [
+        "IVF ",
+        "Ovulation-Stimulating Drugs "
+      ],
+      [
+        "\"Pfizer\">",
+        "Pharmaceutical Company "
+      ],
+      [
+        "Bruce Nichols",
+        "Leslie Meredith"
+      ],
+      [
+        "Sex Drive ",
+        "Testosterone "
+      ],
+      [
+        "author",
+        "male biological clock"
+      ],
+      [
+        "American Association of Sex Educators, Counselors, and Therapists",
+        "Harry Fisch"
+      ],
+      [
+        "cryptorchidism ",
+        "surgery "
+      ],
+      [
+        "Jane",
+        "World"
+      ],
+      [
+        "United States ",
+        "Viagra "
+      ],
+      [
+        "prostate gland",
+        "urethra"
+      ],
+      [
+        "Clomiphene Citrate Alternative ",
+        "Testosterone "
+      ],
+      [
+        "Human Growth Hormone (HGH)",
+        "Viagra Generation"
+      ],
+      [
+        "Medical Professional",
+        "Reader"
+      ],
+      [
+        "Dr. Fisch",
+        "URETHRA"
+      ],
+      [
+        "IVF with ICSI",
+        "Male Infertility "
+      ],
+      [
+        "Carbohydrates ",
+        "Protein "
+      ],
+      [
+        "penis ",
+        "vibratory stimulation "
+      ],
+      [
+        "Clomid",
+        "World Health Organization"
+      ],
+      [
+        "Donor Sperm",
+        "IVF"
+      ]
+    ],
+    "count": 319,
+    "create_time": 1754606174,
+    "update_time": 1754606174,
+    "_id": "doc-f2b583a30b51f0a3aeb5b909d70cedae"
+  },
+  "doc-50b16561b6f3dbd431e1370149239e03": {
+    "relation_pairs": [
+      [
+        "accumulator",
+        "stack"
+      ],
+      [
+        "Alex",
+        "Taylor"
+      ],
+      [
+        "\"Equivalence Theorem",
+        "\"Fixed Points (5.3.4)"
+      ],
+      [
+        "Animal Species",
+        "Zoology"
+      ],
+      [
+        "expressions",
+        "values"
+      ],
+      [
+        "Centre de Recherche Commun, INRIA-Microsoft Research",
+        "Jean-Jacques Lévy"
+      ],
+      [
+        "Gilles Dowek",
+        "Labo. d'Informatique, École polytechnique, route de Saclay, 91128 Palaiseau, France"
+      ],
+      [
+        "closure 〈f, x, t', e'〉 \"<|\"The instruction Apply uses a closure to execute a sequence of instructions.",
+        "instruction Apply"
+      ],
+      [
+        "closure 〈f, x, i, e〉 \"<|\"The sequence '|t|' of instructions generated from the compilation of the term 't' involves creating a closure.",
+        "sequence |t| of instructions "
+      ],
+      [
+        "S(t) + u",
+        "n ↦ 2 * n + 1"
+      ],
+      [
+        "Exercise 3.2",
+        "PCF"
+      ],
+      [
+        "Machine language",
+        "PCF term "
+      ],
+      [
+        "Centre de Recherche Commun, INRIA-Microsoft Research, Parc Orsay Université, Orsay Cedex, France",
+        "Jean-Jacques Lévy"
+      ],
+      [
+        "Concert",
+        "PCF"
+      ],
+      [
+        "Introduction to the Theory of Programming Languages",
+        "Springer-Verlag London Limited"
+      ],
+      [
+        "Denotational Semantics",
+        "Gödel's System T"
+      ],
+      [
+        "Haskell ",
+        "relation "
+      ],
+      [
+        "functions",
+        "input values"
+      ],
+      [
+        "Chapter 3 From Evaluation to Interpretation ",
+        "PCF's denotational semantics "
+      ],
+      [
+        "Term",
+        "β-reduction rule "
+      ],
+      [
+        "PCF",
+        "relation "
+      ],
+      [
+        "relation ",
+        "strategy "
+      ],
+      [
+        "<-> ",
+        "PCF with Records"
+      ],
+      [
+        "<source_entity>",
+        "<target_entity>"
+      ],
+      [
+        "Hindley's Algorithm",
+        "type inference algorithm"
+      ],
+      [
+        "Interest rates",
+        "Market stability"
+      ],
+      [
+        "Mathematics",
+        "Numbers"
+      ],
+      [
+        "E",
+        "f1,f2,..."
+      ],
+      [
+        "PCF",
+        "PCF evaluator "
+      ],
+      [
+        "Gilles Dowek (Corresponding author)",
+        "École polytechnique"
+      ],
+      [
+        "fun x -> t ",
+        "redex "
+      ],
+      [
+        "Continuous Function ",
+        "Fixed Point Theorem "
+      ],
+      [
+        "Gilles Dowek ",
+        "Springer-Verlag London Limited "
+      ],
+      [
+        "Centre de Recherche Commun, INRIA-Microsoft Research, Parc Orsay Université, 28 rue Jean Rostand, 91893 Orsay Cedex, France",
+        "Jean-Jacques Lévy"
+      ],
+      [
+        "Naturals (ℕ)",
+        "set 〚nat〛"
+      ],
+      [
+        "Fixed Point Operator\"<|\"The function definition involves the use of the fixed point operator for recursive functions.",
+        "Nat -> Nat Function"
+      ],
+      [
+        "closure 〈f, x, i, e〉 \"<|\"The term 'e' represents an operation or function that needs to be interpreted by the abstract machine, which is encapsulated in a closure.",
+        "environment e "
+      ],
+      [
+        "PCF",
+        "the authors"
+      ],
+      [
+        "Hindley's Algorithm ",
+        "Robinson's unification algorithm "
+      ],
+      [
+        "principal solution",
+        "unification"
+      ],
+      [
+        "confluence ",
+        "relation  "
+      ],
+      [
+        "m ",
+        "p "
+      ],
+      [
+        "Denotational Semantics ",
+        "PCF "
+      ],
+      [
+        "A ",
+        "B "
+      ],
+      [
+        "Gauss's algorithm ",
+        "type checking "
+      ],
+      [
+        "closure 〈f, x, t', e'〉 ",
+        "environment register\"<|\"A closure encapsulates data and functions in an abstract machine, similar to how the environment register stores information about the current state of computation."
+      ],
+      [
+        "Introduction to the Theory of Programming Languages",
+        "Undergraduate Topics in Computer Science"
+      ],
+      [
+        "Gilles Dowek",
+        "PCF (Programming Language for Computable Functions)"
+      ],
+      [
+        "Gilles Dowek (Corresponding author)",
+        "INRIA-Microsoft Research"
+      ],
+      [
+        "Gérard Huet ",
+        "Thierry Coquand "
+      ],
+      [
+        "Denotational Semantics of PCF\"<|\"The development and understanding of PCF's denotational semantics is a key aspect of its programming paradigm.",
+        "PCF"
+      ],
+      [
+        "big-step operational semantics",
+        "small-step operational semantics"
+      ],
+      [
+        "Renaming",
+        "type inference"
+      ],
+      [
+        "R∗ ",
+        "y1, ...,  are in Fk−1 ∅ "
+      ],
+      [
+        "accumulator",
+        "environment"
+      ],
+      [
+        "\".",
+        "PCF with Records"
+      ],
+      [
+        "Call by Name ",
+        "Small-Step Semantics "
+      ],
+      [
+        "Caml",
+        "PCF "
+      ],
+      [
+        "Jean-Jacques Lévy",
+        "Undergraduate Topics in Computer Science"
+      ],
+      [
+        "Cruz's vision of control and order",
+        "Jordan's commitment to discovery"
+      ],
+      [
+        "environment ",
+        "type checking "
+      ],
+      [
+        "Gilles Dowek and Jean-Jacques Lévy",
+        "Introduction to the Theory of Programming Languages"
+      ],
+      [
+        "t",
+        "u"
+      ],
+      [
+        "Taylor",
+        "The Device"
+      ],
+      [
+        "Maribel Fernandez",
+        "The Translator"
+      ],
+      [
+        "Cantor's Function K ",
+        "Polynomial with Integer Coefficients "
+      ],
+      [
+        "E",
+        "n ↦ n + 2"
+      ],
+      [
+        "10.1007 978 0 85729 076 2_3 Springer-Verlag London Limited ",
+        "Undergraduate Topics in Computer Science Introduction to the Theory of Programming Languages "
+      ],
+      [
+        "De Bruijn indices ",
+        "Searchn instruction \"<|\"De Bruijn indices are used to compile variables using the Searchn instruction."
+      ],
+      [
+        "Federal Reserve Policy Announcement ",
+        "Market Stability "
+      ],
+      [
+        "P",
+        "n ↦ n + 2"
+      ],
+      [
+        "PCF Language ",
+        "Recursive Function "
+      ],
+      [
+        "\"Denotational Semantics (PCF)",
+        "Constant Function "
+      ],
+      [
+        "Introduction to the Theory of Programming Languages",
+        "PCF"
+      ],
+      [
+        "Gilles Dowek",
+        "route de Saclay, 91128 Palaiseau, France"
+      ],
+      [
+        "Jean-Jacques Lévy",
+        "Parc Orsay Université, 28 rue Jean Rostand, 91893 Orsay Cedex, France"
+      ],
+      [
+        "Substitution",
+        "principal solution"
+      ],
+      [
+        "V",
+        "m"
+      ],
+      [
+        "abstract machine",
+        "environment register\"<|\"The abstract machine uses the environment register to store information about the current state of computation."
+      ],
+      [
+        "Gilles Dowek",
+        "Labo. d'Informatique, École polytechnique"
+      ],
+      [
+        "E ",
+        "x "
+      ],
+      [
+        "environment register",
+        "instructions"
+      ],
+      [
+        "0",
+        "fun x -> t"
+      ],
+      [
+        "Jean-Jacques Lévy",
+        "PCF"
+      ],
+      [
+        "environment e ",
+        "term t "
+      ],
+      [
+        "Gilles Dowek and Jean-Jacques Lévy ",
+        "PCF term"
+      ],
+      [
+        "programming languages",
+        "programs"
+      ],
+      [
+        "Big-Step Semantics ",
+        "Call by Value "
+      ],
+      [
+        "Continuous Function",
+        "Least Element (⊥)"
+      ],
+      [
+        "congruence rule ",
+        "fun x -> t "
+      ],
+      [
+        "Hindley's Algorithm",
+        "algorithm"
+      ],
+      [
+        "m",
+        "t"
+      ],
+      [
+        "Call by Value Interpreter",
+        "PCF"
+      ],
+      [
+        "Program",
+        "Term"
+      ],
+      [
+        "C ",
+        "f "
+      ],
+      [
+        "Jean-Jacques Levy's Book",
+        "Theory of Programming Languages"
+      ],
+      [
+        "Backtracking",
+        "Prolog"
+      ],
+      [
+        "Gilles Dowek",
+        "π (Pi)"
+      ],
+      [
+        "100m Sprint Record",
+        "World Athletics Federation"
+      ],
+      [
+        "Cantor's Function K ",
+        "K' Function "
+      ],
+      [
+        "Alex",
+        "Jordan"
+      ],
+      [
+        "Jean-Jacques Lévy",
+        "PCF Abstract Machine "
+      ],
+      [
+        "Call by Name Interpreter",
+        "Exercise 3.1"
+      ],
+      [
+        "PCF with Records",
+        "{}"
+      ],
+      [
+        "accumulator",
+        "code"
+      ],
+      [
+        "exercise 3.14",
+        "lists"
+      ],
+      [
+        "accumulator",
+        "environment register"
+      ],
+      [
+        "congruence rule ",
+        "weak reduction"
+      ],
+      [
+        "Centre de Recherche Commun INRIA-Microsoft Research Parc Orsay Université 28 rue Jean Rostand 91893 Orsay Cedex France < Gilles Dowek Corresponding author Email gilles.dowek polytechnique edu ",
+        "Jean-Jacques Lévy "
+      ],
+      [
+        "Jordan",
+        "Taylor"
+      ],
+      [
+        "call by name",
+        "call by value"
+      ],
+      [
+        "Call by Name Interpreter",
+        "PCF"
+      ],
+      [
+        "Scott's ordering relation",
+        "fixed point operator"
+      ],
+      [
+        "function",
+        "operator"
+      ],
+      [
+        "denotational semantics",
+        "partial function"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "sequence |t| ",
+        "stack\"<|\"The sequence '|t|' is generated from the compilation of the term 't', which involves pushing elements onto and removing them from the stack."
+      ],
+      [
+        "\"π (Pi)",
+        "Temperature in Paris"
+      ],
+      [
+        "functions",
+        "output values"
+      ],
+      [
+        "environment register\"<|\"The instruction Pushenv pushes the environment register onto the stack.",
+        "instruction Pushenv"
+      ],
+      [
+        "algorithm",
+        "type inference"
+      ],
+      [
+        "abstract machine",
+        "registers"
+      ],
+      [
+        "PCF Program for Polynomial Evaluation ",
+        "Polynomial with Integer Coefficients "
+      ],
+      [
+        "term ",
+        "type "
+      ],
+      [
+        "Fixed Point Theorem",
+        "Operational Semantics"
+      ],
+      [
+        "environment",
+        "type"
+      ],
+      [
+        "ifz V1 then V2 else V3 ",
+        "weak reduction "
+      ],
+      [
+        "fix x t",
+        "fun x -> t"
+      ],
+      [
+        "C ",
+        "E "
+      ],
+      [
+        "Paris",
+        "Temperature Function"
+      ],
+      [
+        "s",
+        "z"
+      ],
+      [
+        "Church numerals",
+        "PCF"
+      ],
+      [
+        "Lazy-ML ",
+        "PCF "
+      ],
+      [
+        "redexes ",
+        "term t "
+      ],
+      [
+        "2 * 3",
+        "t + u"
+      ],
+      [
+        "PCF's Denotational Semantics ",
+        "Small-Step Semantics "
+      ],
+      [
+        "Big-Step Semantics ",
+        "Weak Reduction Relation "
+      ],
+      [
+        "Introduction to the Theory of Programming Languages",
+        "Jean-Jacques Lévy"
+      ],
+      [
+        "Gilles Dowek",
+        "PCF Abstract Machine"
+      ],
+      [
+        "\"⊥nat",
+        "Natural Numbers (nat) Type "
+      ],
+      [
+        "INRIA-Microsoft Research",
+        "Jean-Jacques Lévy"
+      ],
+      [
+        "reflexive-transitive closure ",
+        "term t "
+      ],
+      [
+        "strongly complete ordering ",
+        "weakly complete ordering "
+      ],
+      [
+        "S(t) + u",
+        "t + u"
+      ],
+      [
+        "fixed point operator on types",
+        "record type"
+      ],
+      [
+        "Jean-Jacques Lévy",
+        "PCF with References and Assignments"
+      ],
+      [
+        "Federal Reserve Policy Announcement ",
+        "Investor Sentiment "
+      ],
+      [
+        "standard ordering relation over the real numbers interval [0, 1] ",
+        "℘(A) of all subsets of A "
+      ],
+      [
+        "Call by Value Interpreter",
+        "de Bruijn Indices"
+      ],
+      [
+        "PCF with records",
+        "natural number"
+      ],
+      [
+        "exercise 3.13",
+        "pairs"
+      ],
+      [
+        "Gilles Dowek ",
+        "Labo. d'Informatique École polytechnique route de Saclay 91128 Palaiseau France < Jean-Jacques Levy Email jean-jacques levy inria fr "
+      ],
+      [
+        "Jean-Jacques Lévy",
+        "PCF (Programming Language for Computable Functions)"
+      ],
+      [
+        "standard ordering relation over the real numbers interval [0, 1] ",
+        "weakly complete ordering relation "
+      ],
+      [
+        "Caml",
+        "Java\"<|\"Both Caml and Java are programming languages that have similar issues with non-termination in certain constructs."
+      ],
+      [
+        "Interest Rates ",
+        "Regulatory Uncertainty "
+      ],
+      [
+        "Gilles Dowek",
+        "Labo. d'Informatique, École polytechnique, Palaiseau, France"
+      ],
+      [
+        "expressions",
+        "terms"
+      ],
+      [
+        "Introduction to the Theory of Programming Languages",
+        "book title"
+      ],
+      [
+        "PCF",
+        "e"
+      ],
+      [
+        "Rome",
+        "Temperature"
+      ],
+      [
+        "Call by Name Interpreter",
+        "de Bruijn Indices"
+      ],
+      [
+        "Gilles Dowek",
+        "Undergraduate Topics in Computer Science"
+      ],
+      [
+        "Jean-Jacques Lévy",
+        "temperature in Paris"
+      ],
+      [
+        "stack\"<|\"The term 't u' is interpreted by pushing elements onto and removing them from the stack.",
+        "term t u "
+      ],
+      [
+        "exercise 3.15",
+        "trees"
+      ],
+      [
+        "\"Equivalence Theorem",
+        "\"GN(⊥nat -> nat)"
+      ],
+      [
+        "Tokyo",
+        "World Athletics Championship"
+      ],
+      [
+        "Closure ",
+        "Relation "
+      ],
+      [
+        "PCF semantics ",
+        "relation  "
+      ],
+      [
+        "PCF",
+        "typed PCF"
+      ],
+      [
+        "substitution ",
+        "variable binding "
+      ],
+      [
+        "X",
+        "nat"
+      ],
+      [
+        "Epilogue",
+        "Theory of Programming Languages"
+      ],
+      [
+        "Carbon-Fiber Spikes",
+        "Noah Carter"
+      ],
+      [
+        "abstract machine",
+        "interpreter"
+      ],
+      [
+        "Differential Equations",
+        "Physics"
+      ],
+      [
+        "100m Sprint Record",
+        "Noah Carter"
+      ],
+      [
+        "Alex's frustration",
+        "Taylor's authoritarian certainty"
+      ],
+      [
+        "Denotational Semantics",
+        "Matching"
+      ],
+      [
+        "Gilles Dowek (Corresponding author)",
+        "route de Saclay, 91128 Palaiseau, France"
+      ],
+      [
+        "A/X",
+        "X"
+      ],
+      [
+        "PCF",
+        "R"
+      ],
+      [
+        "e: ∀X [X -> X]",
+        "let x = t in u"
+      ],
+      [
+        "Java ",
+        "PCF "
+      ],
+      [
+        "Chapter 3 From Evaluation to Interpretation ",
+        "Gilles Dowek "
+      ],
+      [
+        "Call by Value Interpreter",
+        "Exercise 3.3"
+      ],
+      [
+        "PCF",
+        "Undergraduate Topics in Computer Science"
+      ],
+      [
+        "Constant Function ",
+        "Lemma "
+      ],
+      [
+        "P",
+        "f1,f2,... "
+      ],
+      [
+        "Chapter ",
+        "Machine language"
+      ],
+      [
+        "Gilles Dowek",
+        "PCF"
+      ],
+      [
+        "Gérard Assayag",
+        "PCF"
+      ],
+      [
+        "0",
+        "P"
+      ],
+      [
+        "Big-Step Semantics ",
+        "PCF's Denotational Semantics "
+      ],
+      [
+        "fun x -> t",
+        "nat"
+      ],
+      [
+        "Gilles Dowek",
+        "Jean-Jacques Lévy"
+      ],
+      [
+        "Cruz",
+        "Jordan"
+      ],
+      [
+        "Environment",
+        "algorithm"
+      ],
+      [
+        "Regulatory uncertainty",
+        "The Device"
+      ],
+      [
+        "Chap. 1",
+        "language defined in Chap. 1"
+      ],
+      [
+        "term",
+        "variable"
+      ],
+      [
+        "Gilles Dowek",
+        "PCF Abstract Machine "
+      ],
+      [
+        "Gilles Dowek",
+        "Introduction to the Theory of Programming Languages"
+      ],
+      [
+        "Mathematics",
+        "Robinson's Unification Algorithm"
+      ]
+    ],
+    "count": 205,
+    "create_time": 1754613688,
+    "update_time": 1754613688,
+    "_id": "doc-50b16561b6f3dbd431e1370149239e03"
+  },
+  "doc-5bf9a75f6a232d3a65982bba0ba167fe": {
+    "relation_pairs": [
+      [
+        "Alex",
+        "Taylor"
+      ],
+      [
+        "Cabbage",
+        "Pepper"
+      ],
+      [
+        "Kale Caesar Salad",
+        "Romaine Lettuce"
+      ],
+      [
+        "Butter",
+        "Onion"
+      ],
+      [
+        "Chopped Vegetables",
+        "Eggs"
+      ],
+      [
+        "Sambal Oelek",
+        "Spicy Green Beans"
+      ],
+      [
+        "Leftovers",
+        "Spices and Herbs"
+      ],
+      [
+        "Good and Cheap",
+        "Tomato Scrambled Eggs"
+      ],
+      [
+        "Egg Sandwiches with Mushroom Hash",
+        "rolls or English muffins"
+      ],
+      [
+        "Butter",
+        "Russet Potatoes"
+      ],
+      [
+        "Countertop",
+        "Flour"
+      ],
+      [
+        "Avocado",
+        "Avocado Milkshake"
+      ],
+      [
+        "Cinnamon",
+        "Oatmeal"
+      ],
+      [
+        "baking powder",
+        "salt"
+      ],
+      [
+        "My Dad's Baked Beans",
+        "feta cheese"
+      ],
+      [
+        "Pepper",
+        "Salt"
+      ],
+      [
+        "Non-Profit Organizations",
+        "Workman Publishing"
+      ],
+      [
+        "Karen",
+        "Wilted Cabbage Salad"
+      ],
+      [
+        "Yogurt",
+        "atziki"
+      ],
+      [
+        "Fresh Berries",
+        "Kiwi Fruit"
+      ],
+      [
+        "Cheddar Cheese",
+        "Pierogi"
+      ],
+      [
+        "Or add frozen peas, scallions, olives, or (my favorite) green chiles to do something a little different",
+        "Spicy, Crunchy, Creamy Polenta"
+      ],
+      [
+        "Cumin Seeds",
+        "Ghee or Butter"
+      ],
+      [
+        "Bell Peppers",
+        "Zucchini"
+      ],
+      [
+        "Federal Reserve Policy Announcement",
+        "Market Selloff"
+      ],
+      [
+        "Brine",
+        "Vegetables"
+      ],
+      [
+        "Alex",
+        "Peanut Butter and Jelly Granola Bars"
+      ],
+      [
+        "Cardamom",
+        "Rice Pilaf"
+      ],
+      [
+        "Avocado",
+        "Kermit the Frog"
+      ],
+      [
+        "jelly or jam",
+        "peanut butter"
+      ],
+      [
+        "Peanut Butter and Jelly Granola Bars",
+        "potato and onion"
+      ],
+      [
+        "Taylor",
+        "The Device"
+      ],
+      [
+        "Quiche",
+        "Serves 4"
+      ],
+      [
+        "Cheese ",
+        "Soft Cheese or Mayonnaise "
+      ],
+      [
+        "orange rice",
+        "sweet potato "
+      ],
+      [
+        "Dan Lazin",
+        "Leanne Brown"
+      ],
+      [
+        "cauliflower",
+        "sausage and chile flakes"
+      ],
+      [
+        "Ginger",
+        "Turmeric"
+      ],
+      [
+        "Global Food",
+        "chickpeas"
+      ],
+      [
+        "Gold Futures",
+        "Market Selloff"
+      ],
+      [
+        "Banana Pancakes",
+        "Flour "
+      ],
+      [
+        "Carolie ",
+        "Daikon Radish "
+      ],
+      [
+        "Coconut Rice",
+        "Peanut Chicken and Broccoli with Coconut Rice"
+      ],
+      [
+        "Global Tech Index",
+        "Nexon Technologies Stock Price"
+      ],
+      [
+        "ghee",
+        "lard"
+      ],
+      [
+        "Caramel Banana Delight",
+        "bananas"
+      ],
+      [
+        "Iva",
+        "Tofu Hot Pot"
+      ],
+      [
+        "Peanut Sauce",
+        "Spice Oil"
+      ],
+      [
+        "$0.65",
+        "Vegetable Jambalaya"
+      ],
+      [
+        "goat cheese",
+        "zucchini"
+      ],
+      [
+        "Beet and Chickpea Salad ",
+        "Pineapple Salsa"
+      ],
+      [
+        "Dried Beans",
+        "Fresh Water"
+      ],
+      [
+        "Brown Sugar",
+        "Coconut and Lime Brown Rice Pudding"
+      ],
+      [
+        "Salsa",
+        "Tortilla Chips"
+      ],
+      [
+        "Broiled Grapefruit preparation",
+        "Grapefruit"
+      ],
+      [
+        "pumpkins",
+        "winter squash seeds"
+      ],
+      [
+        "Jacket Sweet Potatoes",
+        "Poutine "
+      ],
+      [
+        "Parmesan cheese",
+        "Smoky and Spicy Roasted Cauliflower"
+      ],
+      [
+        "$3.90",
+        "Vegetable Jambalaya"
+      ],
+      [
+        "Big Batch Tomato Sauce",
+        "Tomato Sauce"
+      ],
+      [
+        "Romano cheese",
+        "breadcrumbs"
+      ],
+      [
+        "Hoppin' John",
+        "Southern cooking"
+      ],
+      [
+        "Chana Masala",
+        "Cooked Chickpeas"
+      ],
+      [
+        "Hummus Recipe",
+        "Spicy Pulled Pork"
+      ],
+      [
+        "Market Selloff",
+        "Nexon Technologies"
+      ],
+      [
+        "Eggplant",
+        "Pasta with Eggplant and Tomato"
+      ],
+      [
+        "Federal Reserve Policy Announcement",
+        "Omega Energy"
+      ],
+      [
+        "Fried Egg",
+        "Green Beans"
+      ],
+      [
+        "Chili Sauce",
+        "Hummus"
+      ],
+      [
+        "\"Wilted Cabbage Salad (recipe)",
+        "Karen's recipe"
+      ],
+      [
+        "Chicken Broth",
+        "Vegetable Scraps"
+      ],
+      [
+        "Groceries",
+        "Protein"
+      ],
+      [
+        "Cheese Toast",
+        "French Onion Soup"
+      ],
+      [
+        "Carolie",
+        "Deconstructed Cabbage Rolls"
+      ],
+      [
+        "Polenta + vegetable + egg = satisfying and delicious",
+        "Spicy, Crunchy, Creamy Polenta"
+      ],
+      [
+        "Cabbage ",
+        "Swiss Chard or Collards "
+      ],
+      [
+        "large bowl",
+        "medium-size bowl"
+      ],
+      [
+        "Ground Beef, Turkey or Pork ",
+        "Sausage "
+      ],
+      [
+        "Coconut",
+        "Honey"
+      ],
+      [
+        "Chili Powder",
+        "Oregano"
+      ],
+      [
+        "Cayenne Pepper",
+        "Coriander"
+      ],
+      [
+        "Best Tomato Sauce",
+        "Chorizo and White Bean Ragù"
+      ],
+      [
+        "all-purpose flour",
+        "clarified butter"
+      ],
+      [
+        "Kale or Spinach",
+        "Roti"
+      ],
+      [
+        "Russet Potatoes",
+        "Vegetable Oil"
+      ],
+      [
+        "Jordan",
+        "The Device"
+      ],
+      [
+        "Coconut Chocolate Cookies",
+        "coconut"
+      ],
+      [
+        "Mexican Street Corn",
+        "cotija cheese"
+      ],
+      [
+        "Smoky and Spicy Roasted Cauliflower",
+        "chipotle chiles in adobo"
+      ],
+      [
+        "Fast Melon Sorbet",
+        "Melons"
+      ],
+      [
+        "Additions ",
+        "Beets "
+      ],
+      [
+        "Ground Beef",
+        "Taco Salad"
+      ],
+      [
+        "Chorizo ",
+        "Deconstructed Cabbage Rolls"
+      ],
+      [
+        "Charlene",
+        "Corner Deli"
+      ],
+      [
+        "\"Dressing (component)",
+        "\"Olive Oil (ingredient)"
+      ],
+      [
+        "Gravy ",
+        "Roasted Potatoes with Chiles "
+      ],
+      [
+        "Dark and Spicy Chili",
+        "Garlic Powder"
+      ],
+      [
+        "Sausage ",
+        "Tomatoes "
+      ],
+      [
+        "Gold Futures",
+        "Safe-Haven Assets"
+      ],
+      [
+        "Fresh Pasta",
+        "Jeanne"
+      ],
+      [
+        "French Onion Soup Recipe",
+        "Marilyn"
+      ],
+      [
+        "Canned tomatoes",
+        "Chickpeas cooked in a pan with ghee or butter plus olive oil and spices"
+      ],
+      [
+        "Tokyo",
+        "World Athletics Federation"
+      ],
+      [
+        "Potato and Kale Rolls with Raita",
+        "Raita"
+      ],
+      [
+        "Cilantro",
+        "Raita"
+      ],
+      [
+        "Canned Goods",
+        "Frozen Foods"
+      ],
+      [
+        "Camilla",
+        "Deviled Eggs"
+      ],
+      [
+        "Breadcrumbs ",
+        "Cabbage "
+      ],
+      [
+        "$4/Day",
+        "retirees"
+      ],
+      [
+        "Chicken",
+        "Oven"
+      ],
+      [
+        "Chana Masala",
+        "Wrap"
+      ],
+      [
+        "Method ",
+        "Roasted Vegetables "
+      ],
+      [
+        "Toast or tortilla",
+        "Tomato Scrambled Eggs"
+      ],
+      [
+        "Banana Pancakes",
+        "Bananas "
+      ],
+      [
+        "Cabbage ",
+        "Carolie "
+      ],
+      [
+        "Chocolate Zucchini Muffins preparation",
+        "author"
+      ],
+      [
+        "Basic Popcorn Recipe",
+        "Popcorn"
+      ],
+      [
+        "Dumpling",
+        "Salsa"
+      ],
+      [
+        "Cabbage ",
+        "Peas or Corn "
+      ],
+      [
+        "Green Rice",
+        "Orange Rice"
+      ],
+      [
+        "Deconstructed Cabbage Rolls",
+        "Rainbow Rice"
+      ],
+      [
+        "Dairy",
+        "Vegetables"
+      ],
+      [
+        "Bay Leaf",
+        "Dill Seeds"
+      ],
+      [
+        "\"Broccoli Apple Salad (recipe)",
+        "\"Brussels Sprout Hash and Eggs (dish)"
+      ],
+      [
+        "garlic ",
+        "pan "
+      ],
+      [
+        "Broccoli",
+        "Peanut Chicken and Broccoli with Coconut Rice"
+      ],
+      [
+        "Carolie ",
+        "Lentils "
+      ],
+      [
+        "Peanut Sauce",
+        "Salsa"
+      ],
+      [
+        "orange rice",
+        "pumpkin "
+      ],
+      [
+        "chorizo and green chile",
+        "collards and bacon"
+      ],
+      [
+        "Deviled Eggs",
+        "Eggs"
+      ],
+      [
+        "beets",
+        "chicken broth "
+      ],
+      [
+        "Raita",
+        "atziki"
+      ],
+      [
+        "Chocolate Zucchini Muffins preparation",
+        "midsummer"
+      ],
+      [
+        "Chickpeas",
+        "Hummus Recipe"
+      ],
+      [
+        "Pork Shoulder",
+        "Spicy Pulled Pork"
+      ],
+      [
+        "Citrus",
+        "Fresh Mint"
+      ],
+      [
+        "Dal preparation",
+        "lentil soup (Dal)"
+      ],
+      [
+        "Fast Melon Sorbet",
+        "Honeydew"
+      ],
+      [
+        "Cheese Curds ",
+        "Poutine "
+      ],
+      [
+        "orange rice",
+        "winter squash "
+      ],
+      [
+        "Dark and Spicy Chili",
+        "Tomato Sauce"
+      ],
+      [
+        "Fast Melon Sorbet",
+        "Food Processor or Blender"
+      ],
+      [
+        "Bananas",
+        "Caramelized Bananas"
+      ],
+      [
+        "Chili Powder",
+        "Lime Juice"
+      ],
+      [
+        "Black-Eyed Peas",
+        "Hoppin' John"
+      ],
+      [
+        "SNAP",
+        "US Federal Government"
+      ],
+      [
+        "Charlene",
+        "Egg Sandwiches with Mushroom Hash"
+      ],
+      [
+        "Cotija Cheese",
+        "Popcorn"
+      ],
+      [
+        "Banana Pancakes",
+        "Eggs "
+      ],
+      [
+        "Groceries You Won't Regret Buying",
+        "Protein"
+      ],
+      [
+        "Fruits",
+        "Grains"
+      ],
+      [
+        "chard ",
+        "plain rice"
+      ],
+      [
+        "Dried Beans",
+        "Eggs"
+      ],
+      [
+        "Tokyo",
+        "World Athletics Championship"
+      ],
+      [
+        "Cheddar and Romano Cheese",
+        "dill"
+      ],
+      [
+        "Cucumber",
+        "Greek Yogurt"
+      ],
+      [
+        "Scallions",
+        "Shallot"
+      ],
+      [
+        "Oatmeal",
+        "Quinoa"
+      ],
+      [
+        "100m Sprint Record",
+        "Noah Carter"
+      ],
+      [
+        "Pineapple Salsa",
+        "Seafood or Pork"
+      ],
+      [
+        "Pierogi",
+        "Soy Sauce"
+      ],
+      [
+        "Cheddar Cheese",
+        "Queso Fresco"
+      ],
+      [
+        "Grilled Cheese Sandwich",
+        "Tomato Soup"
+      ],
+      [
+        "Best Tomato Sauce",
+        "Fresh Pasta"
+      ],
+      [
+        "hot water",
+        "salt"
+      ],
+      [
+        "Rice Krispies",
+        "rolled oats"
+      ],
+      [
+        "olive oil",
+        "turmeric"
+      ],
+      [
+        "Cabbage Slaw",
+        "Hummus Snack"
+      ],
+      [
+        "Beef",
+        "Stew"
+      ],
+      [
+        "pesto",
+        "toast "
+      ],
+      [
+        "Dal preparation",
+        "Lentil soup"
+      ],
+      [
+        "Jordan Matter Photography",
+        "Leanne Brown"
+      ],
+      [
+        "pasta",
+        "ricotta"
+      ],
+      [
+        "Ever-Popular Potato Salad",
+        "Mayonnaise-Based Salads"
+      ],
+      [
+        "Peanut Chicken and Broccoli with Coconut Rice",
+        "Peanut Sauce"
+      ],
+      [
+        "Frozen or Dried Fruit",
+        "Lime"
+      ],
+      [
+        "Tomato Scrambled Eggs",
+        "basil is the best with tomatoes"
+      ],
+      [
+        "Smoothies",
+        "Yogurt Drinks"
+      ],
+      [
+        "Baked Goods",
+        "Nutmeg"
+      ],
+      [
+        "eggs",
+        "fresh bread"
+      ],
+      [
+        "Carolie ",
+        "Kimchi "
+      ],
+      [
+        "Caramelized Bananas",
+        "Nonstick Pan"
+      ],
+      [
+        "Oatmeal",
+        "Pistachios"
+      ],
+      [
+        "Tomato Scrambled Eggs",
+        "butter"
+      ],
+      [
+        "Peanut Sauce",
+        "Tzatziki"
+      ],
+      [
+        "Chocolate Zucchini Muffins preparation",
+        "Zucchini season"
+      ],
+      [
+        "Cheese Curds",
+        "Poutine"
+      ],
+      [
+        "Glass Jars",
+        "Lids"
+      ],
+      [
+        "Cumin Seeds",
+        "Stir-Fry"
+      ],
+      [
+        "Mexican Street Corn",
+        "chipotle chiles in adobo"
+      ],
+      [
+        "Cabbage ",
+        "Sausage"
+      ],
+      [
+        "Cinnamon Stick",
+        "Mustard Seeds"
+      ],
+      [
+        "Flour",
+        "Salt"
+      ],
+      [
+        "Mango",
+        "Mango Lassi"
+      ],
+      [
+        "Chorizo and White Bean Ragù",
+        "Romano Cheese"
+      ],
+      [
+        "Cabbage Slaw",
+        "Hummus Recipe"
+      ],
+      [
+        "Hummus",
+        "Lemon Juice"
+      ],
+      [
+        "Cucumber",
+        "Lettuce"
+      ],
+      [
+        "World Athletics Championship",
+        "World Athletics Federation"
+      ],
+      [
+        "Crude Oil",
+        "Omega Energy"
+      ],
+      [
+        "Onions",
+        "Tomato Soup"
+      ],
+      [
+        "Deviled Eggs",
+        "Scallions"
+      ],
+      [
+        "Good and Cheap",
+        "Workman Publishing"
+      ],
+      [
+        "Chocolate Zucchini Muffins preparation",
+        "Michael"
+      ],
+      [
+        "Cabbage ",
+        "Carrot "
+      ],
+      [
+        "Hummus",
+        "Roasted Garlic"
+      ],
+      [
+        "Roti Flour",
+        "Whole-Wheat Flour"
+      ],
+      [
+        "My Dad's Baked Beans",
+        "chipotle chiles in adobo"
+      ],
+      [
+        "pantry items",
+        "spices"
+      ],
+      [
+        "plain rice",
+        "spinach "
+      ],
+      [
+        "Filipino Chicken Adobo Recipe",
+        "Tony Pangilinan's Family"
+      ],
+      [
+        "Deviled Eggs",
+        "Feta Cheese"
+      ],
+      [
+        "Honey",
+        "Oatmeal"
+      ],
+      [
+        "Lime",
+        "Spicy Broiled Tilapia with Lime"
+      ],
+      [
+        "Summer",
+        "The Author"
+      ],
+      [
+        "Barb",
+        "Empanadas"
+      ],
+      [
+        "Beef Stroganoff",
+        "Broccoli"
+      ],
+      [
+        "Cruz's Vision of Control",
+        "Taylor's Authoritarian Certainty"
+      ],
+      [
+        "Global Red Rice",
+        "Pressure Cooker"
+      ],
+      [
+        "Ghee",
+        "Indian Grocery Stores"
+      ],
+      [
+        "Good and Cheap",
+        "Leanne Brown"
+      ],
+      [
+        "butter or vegetable oil",
+        "rolled oats"
+      ],
+      [
+        "Dairy",
+        "Protein"
+      ],
+      [
+        "beet greens",
+        "plain rice"
+      ],
+      [
+        "flour",
+        "whole-wheat flour"
+      ],
+      [
+        "Canned Tomatoes",
+        "Dried Beans"
+      ],
+      [
+        "beets ",
+        "food processor "
+      ],
+      [
+        "Broiled Eggplant Salad",
+        "Tahini Dressing"
+      ],
+      [
+        "Sesame Oil ",
+        "Tofu Hot Pot"
+      ],
+      [
+        "Empanadas",
+        "Ghee or Butter"
+      ],
+      [
+        "Global Tech Index",
+        "Nexon Technologies"
+      ],
+      [
+        "Philippines",
+        "Tony Pangilinan"
+      ],
+      [
+        "Deconstructed Cabbage Rolls",
+        "Tomato Sauce "
+      ],
+      [
+        "Mushrooms",
+        "Stew"
+      ],
+      [
+        "Bananas",
+        "Peanut Butter"
+      ],
+      [
+        "Global Tech Index",
+        "Market Selloff"
+      ],
+      [
+        "Jalapeño Pepper ",
+        "Scones"
+      ],
+      [
+        "9-inch springform pan",
+        "glass baking dish"
+      ],
+      [
+        "$4/Day",
+        "SNAP"
+      ],
+      [
+        "canned tomatoes",
+        "tuna"
+      ],
+      [
+        "Lentils",
+        "Rice "
+      ],
+      [
+        "Chicken Broth",
+        "Roast Chicken Recipe"
+      ],
+      [
+        "Butter",
+        "Grilled Cheese Sandwich"
+      ],
+      [
+        "Charles",
+        "rainbow rice"
+      ],
+      [
+        "$4/Day",
+        "students"
+      ],
+      [
+        "Jam or Jelly",
+        "Red and Green Grapes"
+      ],
+      [
+        "parsley ",
+        "plain rice"
+      ],
+      [
+        "Butter",
+        "Yogurt"
+      ],
+      [
+        "Fast Melon Sorbet",
+        "Watermelon"
+      ],
+      [
+        "pantry items",
+        "water"
+      ],
+      [
+        "Baklava",
+        "Banana Pancakes"
+      ],
+      [
+        "\"Lemon Juice (ingredient)",
+        "\"Rice Vinegar (ingredient)"
+      ],
+      [
+        "Almonds",
+        "Oatmeal"
+      ],
+      [
+        "lasagna ",
+        "ricotta"
+      ],
+      [
+        "Dal preparation",
+        "author"
+      ],
+      [
+        "Cheddar Cheese",
+        "Milk"
+      ],
+      [
+        "Chili Powder",
+        "Dark and Spicy Chili"
+      ],
+      [
+        "Bay Leaf",
+        "Tea"
+      ],
+      [
+        "Chinese Cooking",
+        "Good and Cheap"
+      ],
+      [
+        "Cheese ",
+        "Olives "
+      ],
+      [
+        "Pulled Pork Sandwiches",
+        "Wilted Cabbage Salad"
+      ],
+      [
+        "Cardamom",
+        "Coriander"
+      ],
+      [
+        "Pressure Cooker",
+        "Sunday"
+      ],
+      [
+        "Chana Masala",
+        "atziki"
+      ],
+      [
+        "Good and Cheap",
+        "Omelet"
+      ],
+      [
+        "Scallions",
+        "Tomato"
+      ],
+      [
+        "capers",
+        "olives"
+      ],
+      [
+        "Carolie ",
+        "Good and Cheap"
+      ],
+      [
+        "Cayenne Pepper",
+        "Chili Powder"
+      ],
+      [
+        "Crispy Chickpeas and Pumpkin Seeds",
+        "chipotle chiles in adobo"
+      ],
+      [
+        "Global Red Rice",
+        "Rice and Salt"
+      ],
+      [
+        "Popcorn",
+        "rice"
+      ],
+      [
+        "Coconut Rice",
+        "Salt"
+      ],
+      [
+        "Corner Deli",
+        "Egg Sandwiches with Mushroom Hash"
+      ],
+      [
+        "Garlic",
+        "Tomato Soup"
+      ],
+      [
+        "Cruz",
+        "The Device"
+      ],
+      [
+        "Raita",
+        "Yogurt"
+      ],
+      [
+        "Rainbow Rice",
+        "Red Rice "
+      ],
+      [
+        "Spicy Green Beans",
+        "sambal oelek"
+      ],
+      [
+        "Garlic ",
+        "Mashed Beets "
+      ],
+      [
+        "Noah Carter",
+        "World Athletics Championship"
+      ],
+      [
+        "Chana Masala",
+        "Raita or yogurt "
+      ],
+      [
+        "Crispy Chickpeas and Pumpkin Seeds",
+        "mayonnaise"
+      ],
+      [
+        "Romano cheese",
+        "anchovy fillets"
+      ],
+      [
+        "French Fries",
+        "Poutine"
+      ],
+      [
+        "Garlic Cloves ",
+        "Spice Combination "
+      ],
+      [
+        "Raita",
+        "Roti"
+      ],
+      [
+        "Pineapple",
+        "Tomato Soup and Grilled Cheese"
+      ],
+      [
+        "100m Sprint Record",
+        "World Athletics Federation"
+      ],
+      [
+        "Alex",
+        "Jordan"
+      ],
+      [
+        "electric mixer",
+        "wooden spoon"
+      ],
+      [
+        "Tomato Scrambled Eggs",
+        "salt and pepper, to taste"
+      ],
+      [
+        "Cocoa Oatmeal",
+        "Karen Lofstrom"
+      ],
+      [
+        "Cauliflower ",
+        "Mashed Cauliflower "
+      ],
+      [
+        "Beef Stroganoff",
+        "Chicken"
+      ],
+      [
+        "fried egg",
+        "green beans"
+      ],
+      [
+        "Oil",
+        "Yeast"
+      ],
+      [
+        "Jalapeño Pepper",
+        "Peanut Sauce"
+      ],
+      [
+        "Cheddar Cheese",
+        "Scones"
+      ],
+      [
+        "Pizza Dough",
+        "Tortilla"
+      ],
+      [
+        "Beet and Chickpea Salad",
+        "Spicy Flavor"
+      ],
+      [
+        "Gravy",
+        "Sage"
+      ],
+      [
+        "Cauliflower ",
+        "Potato Masher "
+      ],
+      [
+        "Chana Masala ",
+        "Roti "
+      ],
+      [
+        "Quesadilla",
+        "Tortillas"
+      ],
+      [
+        "canned tomatoes ",
+        "red rice"
+      ],
+      [
+        "Indian Grocery Stores",
+        "Roti Flour"
+      ],
+      [
+        "Peach Coffee Cake",
+        "peaches"
+      ],
+      [
+        "Creamy Zucchini Fettuccine",
+        "Zucchini"
+      ],
+      [
+        "beets",
+        "garlic"
+      ],
+      [
+        "Peanut Butter",
+        "Tofu"
+      ],
+      [
+        "SNAP",
+        "_Good and Cheap_ 2nd Edition"
+      ],
+      [
+        "Bread",
+        "Corn"
+      ],
+      [
+        "British Weekend Breakfast",
+        "Potato Pancake"
+      ],
+      [
+        "Gravy",
+        "Poutine"
+      ],
+      [
+        "Carbon-Fiber Spikes",
+        "Noah Carter"
+      ],
+      [
+        "Feta Cheese",
+        "Gina"
+      ],
+      [
+        "Jordan's Commitment to Discovery",
+        "Taylor's Authoritarian Certainty"
+      ],
+      [
+        "Garlic",
+        "Onion"
+      ],
+      [
+        "butter pan",
+        "glass baking dish"
+      ],
+      [
+        "French Fries ",
+        "Poutine "
+      ],
+      [
+        "Creative Commons Attribution-NonCommercialShareAlike 4.0 license",
+        "Leanne Brown"
+      ],
+      [
+        "Agua Fresca",
+        "Fruit"
+      ],
+      [
+        "Plain Rice",
+        "Rainbow Rice "
+      ],
+      [
+        "Dumpling",
+        "Peanut Sauce"
+      ],
+      [
+        "Sour Cream",
+        "Yogurt"
+      ],
+      [
+        "Potatoes",
+        "Salt"
+      ],
+      [
+        "Broccoli Apple Salad",
+        "Brussels Sprout Hash and Eggs"
+      ],
+      [
+        "Black-Eyed Peas",
+        "Collards"
+      ],
+      [
+        "Olives",
+        "Scallions"
+      ],
+      [
+        "Oatmeal",
+        "Orange Zest"
+      ]
+    ],
+    "count": 332,
+    "create_time": 1754616644,
+    "update_time": 1754616644,
+    "_id": "doc-5bf9a75f6a232d3a65982bba0ba167fe"
+  },
+  "doc-85b6223ec32384fc1c66b6d67aebe61c": {
+    "relation_pairs": [
+      [
+        "Holland",
+        "Rotterdam"
+      ],
+      [
+        "Joyce Fry",
+        "WVS "
+      ],
+      [
+        "Doreen Last's family ",
+        "Hitchen "
+      ],
+      [
+        "Children in Wartime",
+        "Tressell Publications"
+      ],
+      [
+        "London",
+        "V1"
+      ],
+      [
+        "Government ",
+        "Stroud UDC "
+      ],
+      [
+        "Memorial Hall",
+        "Walter Hurst"
+      ],
+      [
+        "Doreen",
+        "Iris Miller"
+      ],
+      [
+        "Guernsey ",
+        "Joyce Withers "
+      ],
+      [
+        "Evacuees",
+        "Hostel"
+      ],
+      [
+        "Island",
+        "Southampton"
+      ],
+      [
+        "Evelyn Fisher née Baker",
+        "Mike Brown\"<|\"Evelyn Fisher née Baker shared her memories with Mike Brown for his book 'EVACUEES'. "
+      ],
+      [
+        "100m Sprint Record",
+        "World Athletics Federation "
+      ],
+      [
+        "Friends' War Victims Relief Committee",
+        "evacuees"
+      ],
+      [
+        "Blankets",
+        "Lord Woolton"
+      ],
+      [
+        "Battery",
+        "Fort at St Helier Harbour"
+      ],
+      [
+        "Birmingham ",
+        "Sheffield "
+      ],
+      [
+        "A Girl Guide ",
+        "Evacuee Community"
+      ],
+      [
+        "Bailey",
+        "Billeting Officer"
+      ],
+      [
+        "Citadels",
+        "Office of Works"
+      ],
+      [
+        "Britain",
+        "English Channel"
+      ],
+      [
+        "Government ",
+        "National Service "
+      ],
+      [
+        "Clifford Wheatley",
+        "Scout Group"
+      ],
+      [
+        "Evacuees from London's East End",
+        "Miriam McLeod"
+      ],
+      [
+        "100m Sprint Record",
+        "Noah Carter "
+      ],
+      [
+        "Government Booklet – Evacuation – Why and How?",
+        "HMSO"
+      ],
+      [
+        "Billeting Officers",
+        "Colchester"
+      ],
+      [
+        "Gloucestershire",
+        "Stroud"
+      ],
+      [
+        "Colchester",
+        "Evacuees"
+      ],
+      [
+        "Council for the Defence of Madrid",
+        "Spanish Civil War"
+      ],
+      [
+        "LCC",
+        "Mavis Kerr"
+      ],
+      [
+        "Taylor",
+        "The Device"
+      ],
+      [
+        "Lloyd's of London",
+        "Pinewood Film Studios"
+      ],
+      [
+        "Iris Gent ",
+        "Tolleshunt D'Arcy "
+      ],
+      [
+        "Betty Collas",
+        "Nativity Play"
+      ],
+      [
+        "Leeds",
+        "Southampton"
+      ],
+      [
+        "Possilpark district of Glasgow",
+        "Tom Dewar"
+      ],
+      [
+        "Shrewsbury School",
+        "Victoria College "
+      ],
+      [
+        "Germany",
+        "Russia"
+      ],
+      [
+        "Eddie Roland",
+        "Weymouth "
+      ],
+      [
+        "Children's Overseas Reception Board (CORB)",
+        "SS Volendam "
+      ],
+      [
+        "October 1939 ",
+        "Phoney War "
+      ],
+      [
+        "Hastings",
+        "Roy Judge"
+      ],
+      [
+        "House of Commons ",
+        "The Times "
+      ],
+      [
+        "Eddie Roland",
+        "John Kirk"
+      ],
+      [
+        "Mile End Road",
+        "South London"
+      ],
+      [
+        "Birkenhead",
+        "Walter Hurst"
+      ],
+      [
+        "Secker & Warburg",
+        "The Lesson of London"
+      ],
+      [
+        "Birmingham",
+        "Sheffield"
+      ],
+      [
+        "Avery's",
+        "Lord Haw Haw"
+      ],
+      [
+        "Margate ",
+        "Ramsgate "
+      ],
+      [
+        "Nita Jenkins",
+        "Royal Daffodil "
+      ],
+      [
+        "Blind people ",
+        "Luton "
+      ],
+      [
+        "The Ministry of Health",
+        "World War II Evacuation Scheme"
+      ],
+      [
+        "Corton Holiday Camp ",
+        "Kathleen Corton's school "
+      ],
+      [
+        "Government",
+        "Ministry of Food"
+      ],
+      [
+        "Correspondence Columns ",
+        "The Times "
+      ],
+      [
+        "Liverpool ",
+        "Paddington Station "
+      ],
+      [
+        "Germany",
+        "Luftwaffe"
+      ],
+      [
+        "Charles Lindbergh",
+        "Zeppelins"
+      ],
+      [
+        "Donald Wood",
+        "Surrey Advertiser"
+      ],
+      [
+        "Crown Copyright",
+        "Evacuation Process"
+      ],
+      [
+        "Minister of Health",
+        "Walter Elliot"
+      ],
+      [
+        "Area Eight",
+        "Stroud and Nailsworth Defence Committee"
+      ],
+      [
+        "Clacton-on-Sea",
+        "John Kirk"
+      ],
+      [
+        "Dalmain Road School",
+        "Rozel Garnier"
+      ],
+      [
+        "Diphtheria outbreak",
+        "Mary Noyle"
+      ],
+      [
+        "Launc",
+        "Mavis Kerr"
+      ],
+      [
+        "France",
+        "Island"
+      ],
+      [
+        "Evacuation ",
+        "Sir Cecil Weir "
+      ],
+      [
+        "Belvedere ",
+        "Erith "
+      ],
+      [
+        "Mrs R. Channing",
+        "Salvation Army"
+      ],
+      [
+        "Ealing Broadway Station ",
+        "Great Western "
+      ],
+      [
+        "Channel Islands",
+        "London"
+      ],
+      [
+        "Betty Jones",
+        "Rita Curtis"
+      ],
+      [
+        "Anderson Committee",
+        "London"
+      ],
+      [
+        "Reginald Foster ",
+        "Sunday 2 June "
+      ],
+      [
+        "Eddie Roland ",
+        "Guernsey "
+      ],
+      [
+        "Evacuation Authorities",
+        "Malcolm MacDonald"
+      ],
+      [
+        "WVS",
+        "evacuees"
+      ],
+      [
+        "WVS ",
+        "evacuees "
+      ],
+      [
+        "Iris McCartney",
+        "nature studies"
+      ],
+      [
+        "Board of Education ",
+        "Ministry of Home Defence "
+      ],
+      [
+        "Dartford",
+        "West Hill School "
+      ],
+      [
+        "Evacuation Authorities ",
+        "London Infant Schoolchildren "
+      ],
+      [
+        "Corton Holiday Camp ",
+        "Relative "
+      ],
+      [
+        "Children ",
+        "Trains "
+      ],
+      [
+        "_Ourselves in Wartime_",
+        "_The Schools in Wartime_"
+      ],
+      [
+        "ARP",
+        "Ministry of Health"
+      ],
+      [
+        "Anne Peppercorn",
+        "World War II evacuation"
+      ],
+      [
+        "Gravesend in Kent ",
+        "Racecourse in Norfolk"
+      ],
+      [
+        "Christine Pring",
+        "Sutton"
+      ],
+      [
+        "June Cohen",
+        "Underground"
+      ],
+      [
+        "Birmingham ",
+        "Vera Biddle "
+      ],
+      [
+        "Brockley Central School",
+        "London"
+      ],
+      [
+        "June Cohen",
+        "Synagogue"
+      ],
+      [
+        "David Wood ",
+        "evacuee from Kentish Town London "
+      ],
+      [
+        "Fulham",
+        "Phyllis Wilkins"
+      ],
+      [
+        "Devon",
+        "Mavis Kerr"
+      ],
+      [
+        "Mass Evacuation",
+        "Queen Victoria"
+      ],
+      [
+        "Bobby Ovett",
+        "Lavender Clarke"
+      ],
+      [
+        "Belgium",
+        "France"
+      ],
+      [
+        "Billet Family ",
+        "George Powis "
+      ],
+      [
+        "London",
+        "The Blitz"
+      ],
+      [
+        "Evacuee Children ",
+        "New Mum "
+      ],
+      [
+        "Government Booklet – Evacuation – Why and How?",
+        "Ministry of Health"
+      ],
+      [
+        "Britain",
+        "France"
+      ],
+      [
+        "Children's Overseas Reception Board (CORB)",
+        "Devonshire House, London"
+      ],
+      [
+        "London Transport",
+        "Tilbury Riverside Station"
+      ],
+      [
+        "Kent Messenger Newspaper Group",
+        "evacuee hospital trains"
+      ],
+      [
+        "Eddie Roland",
+        "World War II"
+      ],
+      [
+        "Betty Jones",
+        "Christ Church School"
+      ],
+      [
+        "Billeting Notice",
+        "Mr. Ryall"
+      ],
+      [
+        "British Army",
+        "German Army"
+      ],
+      [
+        "Bury",
+        "Danesmoor"
+      ],
+      [
+        "Glasgow",
+        "London"
+      ],
+      [
+        "Duncan Sandys",
+        "V2"
+      ],
+      [
+        "Air Raids",
+        "None"
+      ],
+      [
+        "Manorway School",
+        "Tilbury Riverside Station"
+      ],
+      [
+        "Evacuees",
+        "Mary Spink"
+      ],
+      [
+        "Coney Hill",
+        "Rose Wilkins"
+      ],
+      [
+        "Merseyside ",
+        "The Midlands "
+      ],
+      [
+        "Caroline Williams",
+        "Channel Islands"
+      ],
+      [
+        "London Ministry of Health",
+        "World War II evacuation"
+      ],
+      [
+        "Margaret Sudbury",
+        "Woodlarks in Surrey"
+      ],
+      [
+        "Harvest Time ",
+        "Mouse and Rat Bashing "
+      ],
+      [
+        "Frances Hardy ",
+        "Kitchen Maid "
+      ],
+      [
+        "Admiralty",
+        "David Wood"
+      ],
+      [
+        "Lion ",
+        "Mrs. Moore "
+      ],
+      [
+        "National Council of Labour",
+        "Neville Chamberlain's government"
+      ],
+      [
+        "ARP Committee",
+        "Beveridge Report"
+      ],
+      [
+        "ARP (Air Raid Precautions)",
+        "Government"
+      ],
+      [
+        "Hull Central Library",
+        "Southwark Local History Unit"
+      ],
+      [
+        "Doreen Last",
+        "World War II evacuation"
+      ],
+      [
+        "Eddie Roland",
+        "Eddie's Father"
+      ],
+      [
+        "Joyce Fry",
+        "Somerset"
+      ],
+      [
+        "ARP Department",
+        "WVS"
+      ],
+      [
+        "Maureen Phizacklea",
+        "Mavis"
+      ],
+      [
+        "Evacuees from London's East End",
+        "Sir Cecil Weir"
+      ],
+      [
+        "Egleton, Rutland",
+        "Jennifer Satchell"
+      ],
+      [
+        "French Government",
+        "Paris, Tours, Bordeaux"
+      ],
+      [
+        "Jimmy",
+        "Wandsworth"
+      ],
+      [
+        "Anderson Committee",
+        "Board of Education"
+      ],
+      [
+        "Beveridge Committee ",
+        "Social Security Report "
+      ],
+      [
+        "Cheshire",
+        "Joyce Withers"
+      ],
+      [
+        "Mrs Gernell",
+        "Ursula Nott"
+      ],
+      [
+        "Hatfield Modern School",
+        "Hull Central Library"
+      ],
+      [
+        "ARP Committee",
+        "Government"
+      ],
+      [
+        "Bury",
+        "Tottington"
+      ],
+      [
+        "Bobby Ovett",
+        "Raymond Watkins"
+      ],
+      [
+        "Germany",
+        "Hitler"
+      ],
+      [
+        "Munich Crisis",
+        "Phoney War"
+      ],
+      [
+        "Joyce Fry ",
+        "WVS "
+      ],
+      [
+        "100m Sprint Record ",
+        "World Athletics Federation "
+      ],
+      [
+        "Evacuation Scheme",
+        "Government Buildings"
+      ],
+      [
+        "Chingford",
+        "Mrs Gernell"
+      ],
+      [
+        "Guernsey",
+        "Roy Simon"
+      ],
+      [
+        "Diphtheria outbreak",
+        "Margaret Cronin"
+      ],
+      [
+        "Hagley",
+        "Vera Sibley"
+      ],
+      [
+        "Colchester",
+        "London"
+      ],
+      [
+        "Jersey",
+        "S.A. Yates"
+      ],
+      [
+        "Jersey",
+        "Mrs R. Channing"
+      ],
+      [
+        "France",
+        "June 16, 1940 "
+      ],
+      [
+        "Colchester County High School for Girls ",
+        "Doreen Last "
+      ],
+      [
+        "100m Sprint Record ",
+        "Noah Carter "
+      ],
+      [
+        "Tokyo",
+        "World Athletics Championship"
+      ],
+      [
+        "New Cross Gate, Wimbledon and Richmond ",
+        "Southern Railway "
+      ],
+      [
+        "Government",
+        "Ministry of Health"
+      ],
+      [
+        "Tokyo ",
+        "World Athletics Championship "
+      ],
+      [
+        "Eddie Roland",
+        "Eddie's Father "
+      ],
+      [
+        "Government ",
+        "Taylor "
+      ],
+      [
+        "Munich Crisis",
+        "Versailles Treaty"
+      ],
+      [
+        "Channel Islands Committee",
+        "Mr M.E. Weatherall"
+      ],
+      [
+        "Fred Bond",
+        "Guernsey"
+      ],
+      [
+        "Walter Hurst",
+        "school facilities"
+      ],
+      [
+        "Mum",
+        "Vera Sibley"
+      ],
+      [
+        "Bethnal Green",
+        "Donald Wood"
+      ],
+      [
+        "Caravan",
+        "Ursula Nott"
+      ],
+      [
+        "Caroline Williams",
+        "London"
+      ],
+      [
+        "Cambridge",
+        "London School of Economics"
+      ],
+      [
+        "Joyce Withers ",
+        "Mr. Lanham "
+      ],
+      [
+        "Huddersfield ",
+        "Joyce Fry "
+      ],
+      [
+        "British Legion Hall",
+        "Working Man's Institute"
+      ],
+      [
+        "Margaret Cronin",
+        "Welsh family"
+      ],
+      [
+        "Clapton Girls' Secondary School",
+        "Miriam McLeod"
+      ],
+      [
+        "15 February",
+        "Ministry of Health Circular"
+      ],
+      [
+        "Avery's",
+        "Smethwick"
+      ],
+      [
+        "David Wood",
+        "farm"
+      ],
+      [
+        "The West Country",
+        "Wales"
+      ],
+      [
+        "The First Evacuation",
+        "WARTIME BRITAIN 1939–1945"
+      ],
+      [
+        "Army Technical School based in St Peter's Barracks",
+        "Chateau Plaisir"
+      ],
+      [
+        "Atlas Insurance Company",
+        "Baedecker Raid on Bath"
+      ],
+      [
+        "Eddie Roland ",
+        "Portsmouth "
+      ],
+      [
+        "Mrs Rothschild",
+        "Nativity Play"
+      ],
+      [
+        "Carbon-Fiber Spikes",
+        "Noah Carter "
+      ],
+      [
+        "Hostel",
+        "Walter Hurst"
+      ],
+      [
+        "Lady Reading",
+        "Women's Voluntary Service (WVS)"
+      ],
+      [
+        "Rozel Garnier",
+        "WAAF (Women's Auxiliary Air Force)"
+      ],
+      [
+        "1000 trains ",
+        "Women and children "
+      ],
+      [
+        "Evelyn Baker",
+        "Harding family"
+      ],
+      [
+        "George Harrap",
+        "The Black-out Book"
+      ],
+      [
+        "Dover Front ",
+        "Evacuees "
+      ],
+      [
+        "Dover ",
+        "Eastbourne "
+      ],
+      [
+        "An Al Fresco Classroom ",
+        "HMSO "
+      ],
+      [
+        "Bawdsby Lodge",
+        "Jean Garnham"
+      ],
+      [
+        "Carbon-Fiber Spikes ",
+        "Noah Carter "
+      ],
+      [
+        "Leeds ",
+        "Southampton "
+      ],
+      [
+        "Pebmarsh",
+        "Ursula Nott"
+      ],
+      [
+        "Evacuation Hostel",
+        "Walter Hurst"
+      ],
+      [
+        "Archie Salvidge ",
+        "Bermondsey "
+      ],
+      [
+        "London",
+        "World War II"
+      ],
+      [
+        "Fontana",
+        "Keep Smiling Through"
+      ],
+      [
+        "Middle Class ",
+        "Upper Class "
+      ],
+      [
+        "Expectant mothers ",
+        "Oxford "
+      ],
+      [
+        "Lillian Clegg",
+        "Ministry of Health"
+      ],
+      [
+        "Evacuation Nursery Worker",
+        "Scottish Evacuation Hostel Worker"
+      ],
+      [
+        "ARP Committee",
+        "Sir John Anderson"
+      ],
+      [
+        "ARP Committee",
+        "Victims Relief Committee"
+      ],
+      [
+        "Board of Education",
+        "Chief Inspector for Elementary Schools"
+      ],
+      [
+        "Amelia Earhart",
+        "Amy Johnson"
+      ],
+      [
+        "Evacuation of children from Jersey",
+        "We all have to leave the Island tomorrow. France has been taken."
+      ],
+      [
+        "Blitzkrieg",
+        "Phoney War"
+      ],
+      [
+        "Penard Church Hall",
+        "Scotney Castle"
+      ],
+      [
+        "Denmark",
+        "Norway"
+      ],
+      [
+        "Bayham Abbey",
+        "Kings School, Rochester"
+      ],
+      [
+        "Bristol Temple Meads Station ",
+        "Falfield "
+      ],
+      [
+        "Children ",
+        "Nurses "
+      ],
+      [
+        "Lavender Clarke",
+        "Ursula Nott"
+      ],
+      [
+        "London",
+        "Women's Voluntary Service (WVS)"
+      ],
+      [
+        "Brockley Central School, South London",
+        "London Metropolitan Archives"
+      ],
+      [
+        "Girl Guides",
+        "Joyce Withers"
+      ],
+      [
+        "London's East End",
+        "Miriam McLeod"
+      ],
+      [
+        "Liverpool",
+        "Paddington Station"
+      ],
+      [
+        "Betty Collas",
+        "Jersey"
+      ],
+      [
+        "Rothschild family",
+        "Waddesdon Manor"
+      ],
+      [
+        "Clara",
+        "June Wolfson"
+      ],
+      [
+        "Board of Education",
+        "Ministry of Home Defence"
+      ],
+      [
+        "Channel Isles Societies ",
+        "Shirley Barry"
+      ],
+      [
+        "Father Christmas",
+        "Silent Night"
+      ],
+      [
+        "Lillian Clegg",
+        "North Wales"
+      ],
+      [
+        "Country Life ",
+        "Jane Black "
+      ],
+      [
+        "Ministry of Labour",
+        "Southport"
+      ],
+      [
+        "Evacuation of children from Jersey",
+        "Ruth"
+      ],
+      [
+        "Bristol Temple Meads Station",
+        "Falfield"
+      ],
+      [
+        "Betty Collas",
+        "Surrey"
+      ],
+      [
+        "Hagley",
+        "West Midlands"
+      ],
+      [
+        "ARP Department",
+        "Plymouth"
+      ],
+      [
+        "Betty Jones ",
+        "Yarmouth Primary School "
+      ],
+      [
+        "ARP",
+        "Air Raid Precautions"
+      ],
+      [
+        "Boards of Education and Trade",
+        "Ministries of Health and Transport"
+      ],
+      [
+        "David Wood",
+        "evacuee from Kentish Town London"
+      ],
+      [
+        "Audrey Wines née Arnold",
+        "Mike Brown\"<|\"Audrey Wines née Arnold shared her memories with Mike Brown for his book 'EVACUEES'. "
+      ],
+      [
+        "Battle of Britain",
+        "Margaret Cronin"
+      ],
+      [
+        "Local Channel Isles Society ",
+        "Roy Simon"
+      ],
+      [
+        "Eddie Roland",
+        "Guernsey"
+      ],
+      [
+        "\"Woods'",
+        "The Black-out Book"
+      ],
+      [
+        "Colchester ",
+        "Doreen Last "
+      ],
+      [
+        "Betty Jones",
+        "London"
+      ],
+      [
+        "Billets",
+        "Rochester Mathematical School"
+      ],
+      [
+        "Evacuees",
+        "Submarine "
+      ],
+      [
+        "Evacuees",
+        "Ministry"
+      ],
+      [
+        "Lynette Harding",
+        "Mr. Harding"
+      ],
+      [
+        "Eddie Roland's family ",
+        "Guernsey"
+      ],
+      [
+        "Evacuation ",
+        "Hitler"
+      ],
+      [
+        "Alice",
+        "Clara"
+      ],
+      [
+        "Ourselves in Wartime",
+        "evacuation efforts"
+      ],
+      [
+        "Philip D'Arthreau",
+        "Victoria College"
+      ],
+      [
+        "Ministry of Health",
+        "Prime Minister"
+      ],
+      [
+        "Wales",
+        "Walter Hurst"
+      ],
+      [
+        "Doey ",
+        "London Buses "
+      ],
+      [
+        "Glasgow ",
+        "London "
+      ],
+      [
+        "Doodlebug",
+        "World War II"
+      ],
+      [
+        "Eddie Roland's evacuation train ",
+        "Weymouth "
+      ],
+      [
+        "Chiswick",
+        "V2"
+      ],
+      [
+        "Birmingham Evacuees",
+        "S.A. Yates "
+      ],
+      [
+        "Green Line coaches ",
+        "Hospital patients "
+      ],
+      [
+        "Betty Goodyear",
+        "City Road Senior Girls' School"
+      ],
+      [
+        "Mum",
+        "Rita Curtis"
+      ],
+      [
+        "Brownies",
+        "Joyce Withers"
+      ],
+      [
+        "Blanche",
+        "Jimmy"
+      ],
+      [
+        "Evacuees ",
+        "Roan School "
+      ],
+      [
+        "Baedecker Raid on Bath",
+        "David Wood"
+      ],
+      [
+        "Channel Isles Societies",
+        "Shirley Barry"
+      ],
+      [
+        "Anderson Committee",
+        "Czechoslovakia"
+      ],
+      [
+        "Bedford School",
+        "Victoria College "
+      ],
+      [
+        "ARP ",
+        "Air Raid Precautions "
+      ],
+      [
+        "Tynemouth ",
+        "Wallsend "
+      ],
+      [
+        "Local Channel Isles Society",
+        "Roy Simon"
+      ],
+      [
+        "Evacuation Helper",
+        "Oliver Goldsmith Dispersal Point"
+      ],
+      [
+        "Air Raid Protection: the Facts",
+        "Cambridge Scientists"
+      ],
+      [
+        "Aylesbury, Bucks",
+        "London"
+      ],
+      [
+        "Colonel Hopton ",
+        "Pheasant Shoots "
+      ],
+      [
+        "Canterbury ",
+        "Folkestone "
+      ],
+      [
+        "Atlas Insurance Company",
+        "Guardian Royal Exchange PLC"
+      ],
+      [
+        "Evacuation of children from Jersey",
+        "Marge"
+      ],
+      [
+        "Dagenham",
+        "Linda Stebbing"
+      ],
+      [
+        "Lower Swell ",
+        "Moreton in the Marsh "
+      ],
+      [
+        "Billeting Officer",
+        "Eddie Roland"
+      ],
+      [
+        "Britain",
+        "Churchill"
+      ],
+      [
+        "Eddie Roland ",
+        "Weymouth "
+      ],
+      [
+        "Gloucestershire",
+        "Phyllis Wilkins"
+      ],
+      [
+        "Apple Picking ",
+        "Rush Baskets "
+      ],
+      [
+        "Mike Brown",
+        "The History Press"
+      ],
+      [
+        "Minister of Health ",
+        "Walter Elliot "
+      ],
+      [
+        "Birkenhead ",
+        "Frances Hardy "
+      ],
+      [
+        "Margaret Woodrow ",
+        "Middlesex "
+      ],
+      [
+        "Evacuation",
+        "Joyce Fry"
+      ],
+      [
+        "Mrs R. Channing",
+        "Weymouth"
+      ],
+      [
+        "Anne Peppercorn",
+        "Claygate"
+      ],
+      [
+        "Ritchie Calder",
+        "The Lesson of London"
+      ],
+      [
+        "Colchester",
+        "Doreen Last"
+      ],
+      [
+        "Halesowen",
+        "Vera Sibley"
+      ],
+      [
+        "Eddie Roland's evacuation train",
+        "Weymouth "
+      ],
+      [
+        "Birmingham Evacuees ",
+        "S.A. Yates"
+      ],
+      [
+        "Bedford School",
+        "Shrewsbury School"
+      ],
+      [
+        "Bury Council",
+        "Channel Isles Societies "
+      ],
+      [
+        "Billeting Officer ",
+        "Local Housing Authority "
+      ],
+      [
+        "Betty Jones' family ",
+        "London"
+      ],
+      [
+        "Iris McCartney",
+        "rose hips"
+      ],
+      [
+        "London",
+        "Mass Evacuation"
+      ],
+      [
+        "Air raid casualties ",
+        "Evacuation "
+      ],
+      [
+        "Doreen Last's family",
+        "Hitchen"
+      ],
+      [
+        "London",
+        "W.G. Eady"
+      ],
+      [
+        "Bristol",
+        "Federal Reserve"
+      ],
+      [
+        "Iris Miller",
+        "Mrs. Henry"
+      ],
+      [
+        "London Transport buses ",
+        "Southend "
+      ],
+      [
+        "Children's Overseas Reception Board (CORB)",
+        "SS City of Benares "
+      ],
+      [
+        "Peggy Masterson",
+        "Suffolk"
+      ],
+      [
+        "Evacuee Process",
+        "Roy Judge"
+      ],
+      [
+        "Home Office",
+        "Ministry of Health for Scotland"
+      ],
+      [
+        "Bethnal Green",
+        "Newmarket"
+      ],
+      [
+        "Evacuees",
+        "Totnes Road Isolation Hospital"
+      ],
+      [
+        "Doreen Last",
+        "Little Catfield "
+      ],
+      [
+        "J.B.S. Haldane",
+        "evacuation "
+      ],
+      [
+        "Ourselves in Wartime ",
+        "evacuation efforts "
+      ],
+      [
+        "Berkshire",
+        "Margaret Cordell"
+      ],
+      [
+        "Channel Islands",
+        "Princess Elizabeth"
+      ],
+      [
+        "Bognor ",
+        "Worthing "
+      ],
+      [
+        "Batsford",
+        "The Channel Islands Occupation & Liberation"
+      ],
+      [
+        "Board of Education",
+        "Croydon"
+      ],
+      [
+        "German plane",
+        "Phyllis Wilkins"
+      ],
+      [
+        "Government Evacuation Scheme",
+        "WVS (Women's Voluntary Service)"
+      ]
+    ],
+    "count": 342,
+    "create_time": 1754617492,
+    "update_time": 1754617492,
+    "_id": "doc-85b6223ec32384fc1c66b6d67aebe61c"
+  }
+}

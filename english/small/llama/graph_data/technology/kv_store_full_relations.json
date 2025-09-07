@@ -1,0 +1,818 @@
+{
+  "doc-f785b686e86e121500f8dad3c7bde5c7": {
+    "relation_pairs": [
+      [
+        "Dominik Hierner",
+        "iOS components of libpd"
+      ],
+      [
+        "Alex",
+        "Taylor"
+      ],
+      [
+        "PdAudioController",
+        "PdBase"
+      ],
+      [
+        "GuitarTunerActivity",
+        "PdService"
+      ],
+      [
+        "RjDj Player for iOS",
+        "ScenePlayer"
+      ],
+      [
+        "Reality Jockey Ltd.",
+        "RjDj"
+      ],
+      [
+        "BSD license ",
+        "libpd"
+      ],
+      [
+        "O'Reilly Media",
+        "Peter Brinkmann"
+      ],
+      [
+        "Applications",
+        "libpd"
+      ],
+      [
+        "Properties",
+        "libpd"
+      ],
+      [
+        "GTViewController ",
+        "UIWindow "
+      ],
+      [
+        "Android Software Development Kit (SDK)",
+        "Applications"
+      ],
+      [
+        "440Hz",
+        "MIDI note value 69"
+      ],
+      [
+        "Java Development Kit (JDK)",
+        "libpd "
+      ],
+      [
+        "RjDj",
+        "ScenePlayer"
+      ],
+      [
+        "Chapter 4",
+        "libpd"
+      ],
+      [
+        "git clone",
+        "terminal"
+      ],
+      [
+        "Cupcake",
+        "VersionedAudioFormat.java"
+      ],
+      [
+        "O'Reilly books may be purchased for educational, business, or sales promotional use.",
+        "http://my.safaribooksonline.com "
+      ],
+      [
+        "Python programming language",
+        "libpd library"
+      ],
+      [
+        "RjDj Player for iOS",
+        "iOS App Store"
+      ],
+      [
+        "GTViewController",
+        "PdDispatcher"
+      ],
+      [
+        "GTViewController",
+        "_\"PitchView.h\""
+      ],
+      [
+        "PitchView",
+        "pitch_label"
+      ],
+      [
+        "Reality Jockey Ltd.",
+        "libpd"
+      ],
+      [
+        "Accelerometer",
+        "Gyroscope"
+      ],
+      [
+        "Android Software Development Kit (SDK)",
+        "libpd "
+      ],
+      [
+        "PdBase ",
+        "libpd "
+      ],
+      [
+        "PdAudio",
+        "Pure Data"
+      ],
+      [
+        "GuitarTuner ",
+        "iPod Simulator "
+      ],
+      [
+        "GitHub",
+        "libpd.git"
+      ],
+      [
+        "Tokyo ",
+        "World Athletics Championship"
+      ],
+      [
+        "Reality Jockey Ltd.",
+        "RjDj "
+      ],
+      [
+        "GuitarTuner",
+        "libpd-ios"
+      ],
+      [
+        "Android Software Development Kit (SDK)",
+        "Android developer site "
+      ],
+      [
+        "Accelerometer",
+        "ScenePlayer"
+      ],
+      [
+        "Android Development Tools (ADT)",
+        "Eclipse"
+      ],
+      [
+        "Git ",
+        "libpd "
+      ],
+      [
+        "Miller Puckette",
+        "Pure Data"
+      ],
+      [
+        "Richard Lawler",
+        "iOS sample projects and Objective-C bindings of libpd"
+      ],
+      [
+        "Abstractions",
+        "Pd code organization"
+      ],
+      [
+        "GNU Lesser General Public License ",
+        "expr~"
+      ],
+      [
+        "PdCore ",
+        "libpd"
+      ],
+      [
+        "Android Developers Blog",
+        "Java"
+      ],
+      [
+        "C++ wrapper for libpd and openFrameworks integration",
+        "Dan Wilcox"
+      ],
+      [
+        "Android API",
+        "libpd API"
+      ],
+      [
+        "GNU General Public License ",
+        "expr"
+      ],
+      [
+        "Android Development Tools",
+        "manufacturer-specific tweaks"
+      ],
+      [
+        "Chris McCormick",
+        "PdWebkitDroid"
+      ],
+      [
+        "Android software development kit (SDK)",
+        "libpd library"
+      ],
+      [
+        "RjDj",
+        "Rob Thomas"
+      ],
+      [
+        "PdBase",
+        "tuner.pd"
+      ],
+      [
+        "O'Reilly books may be purchased for educational, business, or sales promotional use.",
+        "corporate@oreilly.com \"<|\"Contact corporate@oreilly.com for more information about purchasing O'Reilly books."
+      ],
+      [
+        "Shawn Wallace",
+        "book about libpd"
+      ],
+      [
+        "Bastille Day 2010 event",
+        "Motorola Droid device"
+      ],
+      [
+        "GitBash",
+        "Unix command line"
+      ],
+      [
+        "Crude Oil",
+        "Omega Energy"
+      ],
+      [
+        "GTViewController",
+        "patch"
+      ],
+      [
+        "Pd Vanilla",
+        "RjDj Development Library (rjlib)"
+      ],
+      [
+        "HTTP Proxy",
+        "RjDj Player for iOS"
+      ],
+      [
+        "Apple ",
+        "Google "
+      ],
+      [
+        "C++ programming language",
+        "openFrameworks framework"
+      ],
+      [
+        "Taylor",
+        "The Device"
+      ],
+      [
+        "Daleks",
+        "Pd"
+      ],
+      [
+        "SD card",
+        "ScenePlayer"
+      ],
+      [
+        "Android Development Tools",
+        "Pd for Android"
+      ],
+      [
+        "IBinder",
+        "PdService"
+      ],
+      [
+        "Git ",
+        "Xcode 4.2 "
+      ],
+      [
+        "API Level 3 (Cupcake) ",
+        "Devices running Cupcake or Donut "
+      ],
+      [
+        "GTViewController ",
+        "UIApplication "
+      ],
+      [
+        "Pd",
+        "libpd"
+      ],
+      [
+        "Git",
+        "Mac"
+      ],
+      [
+        "Noah Carter",
+        "World Athletics Championship"
+      ],
+      [
+        "iOS",
+        "libpd"
+      ],
+      [
+        "Attribute Inspector tab ",
+        "GTViewController.xib "
+      ],
+      [
+        "Miller Puckette",
+        "_Theory and Technique of Electronic Music_"
+      ],
+      [
+        "AudioToolbox.framework",
+        "PdAudioController"
+      ],
+      [
+        "GitHub ",
+        "Xcode 4.2"
+      ],
+      [
+        "Xcode 4.2 ",
+        "iOS device "
+      ],
+      [
+        "Federal Reserve",
+        "Stock markets"
+      ],
+      [
+        "Pd Vanilla",
+        "libpd"
+      ],
+      [
+        "RjDj",
+        "rj_image"
+      ],
+      [
+        "Pure Data",
+        "libpd"
+      ],
+      [
+        "RjDj",
+        "Table 3-1"
+      ],
+      [
+        "TextView",
+        "main.xml"
+      ],
+      [
+        "Pd Vanilla",
+        "expr~"
+      ],
+      [
+        "Android Branch of libpd",
+        "libpd Audio glue"
+      ],
+      [
+        "PdDispatcher",
+        "fiddle~ source code"
+      ],
+      [
+        "Naim Falandino",
+        "libpd"
+      ],
+      [
+        "User ",
+        "libpd "
+      ],
+      [
+        "GNU General Public License",
+        "Pd Vanilla"
+      ],
+      [
+        "Figure 2-5 ",
+        "Pd "
+      ],
+      [
+        "Alex",
+        "Jordan"
+      ],
+      [
+        "AudioWrapper",
+        "PdAudio"
+      ],
+      [
+        "Android developer site ",
+        "libpd wiki "
+      ],
+      [
+        "Pure Data",
+        "Reality Jockey Ltd."
+      ],
+      [
+        "Android devices",
+        "ScenePlayer"
+      ],
+      [
+        "PdAudio",
+        "init method"
+      ],
+      [
+        "PhoneStateListener",
+        "TelephonyManager"
+      ],
+      [
+        "Android",
+        "libpd"
+      ],
+      [
+        "Pure Data Convention 2011",
+        "Weimar"
+      ],
+      [
+        "Git",
+        "Xcode 4.2"
+      ],
+      [
+        "Jordan",
+        "Taylor"
+      ],
+      [
+        "Android developer site ",
+        "Git "
+      ],
+      [
+        "Michael Breidenbrücker",
+        "libpd's iOS components"
+      ],
+      [
+        "Frank Barknecht",
+        "RjDj scene for libpd"
+      ],
+      [
+        "iPhone ",
+        "iPod Touch "
+      ],
+      [
+        "PdAudio ",
+        "libpd"
+      ],
+      [
+        "Figure 6-11 ",
+        "connections tab "
+      ],
+      [
+        "Canvas ",
+        "Object "
+      ],
+      [
+        "iOS software development kit (SDK)",
+        "libpd library"
+      ],
+      [
+        "PdBase ",
+        "PdDispatcher "
+      ],
+      [
+        "Android Apps",
+        "Market Selloff"
+      ],
+      [
+        "Peter Kirn",
+        "libpd"
+      ],
+      [
+        "Object ",
+        "Put"
+      ],
+      [
+        "World Scientific",
+        "_Theory and Technique of Electronic Music_"
+      ],
+      [
+        "Android",
+        "Java concurrency"
+      ],
+      [
+        "Joe White",
+        "RjDj"
+      ],
+      [
+        "EGit",
+        "Eclipse"
+      ],
+      [
+        "Apple App Store",
+        "RjDj Player for iOS"
+      ],
+      [
+        "Reality Jockey Ltd.",
+        "ScenePlayer"
+      ],
+      [
+        "PdDispatcher",
+        "patch"
+      ],
+      [
+        "Android Audio ",
+        "Device "
+      ],
+      [
+        "Pd Vanilla",
+        "expr"
+      ],
+      [
+        "Android ScenePlayer",
+        "RjDj Development Library (rjlib)"
+      ],
+      [
+        "Johannes Kreidler",
+        "Pd Tutorial"
+      ],
+      [
+        "Android device",
+        "libpd wiki at GitHub"
+      ],
+      [
+        "Chris McCormick",
+        "PdDroidParty"
+      ],
+      [
+        "CircleOfFifths",
+        "ScenePlayer"
+      ],
+      [
+        "fiddle~ object ",
+        "microphone input "
+      ],
+      [
+        "Frank Barknecht",
+        "RjDj"
+      ],
+      [
+        "Bérenger Recoules",
+        "Stereolux"
+      ],
+      [
+        "Pure Data (Pd)",
+        "libpd-ios"
+      ],
+      [
+        "AndroidManifest.xml",
+        "project.properties "
+      ],
+      [
+        "Chris McCormick's rjzserver tool",
+        "RjDj Development Library (rjlib)"
+      ],
+      [
+        "MIDI",
+        "libpd"
+      ],
+      [
+        "Global Tech Index",
+        "Nexon Technologies"
+      ],
+      [
+        "GitHub",
+        "libpd"
+      ],
+      [
+        "Pd for iOS ",
+        "libpd "
+      ],
+      [
+        "AVAudioSessionDelegate",
+        "PdDispatcher"
+      ],
+      [
+        "Rich Eakin",
+        "patch file management in libpd"
+      ],
+      [
+        "Gyroscope",
+        "RjDj"
+      ],
+      [
+        "midinote",
+        "patch "
+      ],
+      [
+        "AVFoundation.framework",
+        "GTAppDelegate"
+      ],
+      [
+        "$0 tag",
+        "Pd patch identification"
+      ],
+      [
+        "Andy Farnell",
+        "_Designing Sound_"
+      ],
+      [
+        "Figure 2-4 ",
+        "Pd "
+      ],
+      [
+        "RjDj",
+        "rj_text"
+      ],
+      [
+        "libpd Audio glue",
+        "sample apps"
+      ],
+      [
+        "Pd Everywhere forum",
+        "libpd wiki at GitHub"
+      ],
+      [
+        "EGit",
+        "Xcode 4.2"
+      ],
+      [
+        "Miller Puckette",
+        "libpd"
+      ],
+      [
+        "Xcode",
+        "libpd-ios"
+      ],
+      [
+        "GTAppDelegate",
+        "UIApplicationDelegate"
+      ],
+      [
+        "Chapter 6 ",
+        "Pd for iOS "
+      ],
+      [
+        "Xcode 4.2",
+        "libpd community"
+      ],
+      [
+        "MIT Press",
+        "_Designing Sound_"
+      ],
+      [
+        "Guitar Tuner Patch",
+        "second version"
+      ],
+      [
+        "RjDj",
+        "rjlib"
+      ],
+      [
+        "GTViewController ",
+        "trigger "
+      ],
+      [
+        "O'Reilly Media",
+        "Shawn Wallace"
+      ],
+      [
+        "Pd patch",
+        "RjDj"
+      ],
+      [
+        "Pd",
+        "rjzserver"
+      ],
+      [
+        "ADT Version 15",
+        "Eclipse 3.7"
+      ],
+      [
+        "Apple's iOS Developer Program ",
+        "Xcode "
+      ],
+      [
+        "GTViewController",
+        "tuner.pd"
+      ],
+      [
+        "Android ",
+        "Device "
+      ],
+      [
+        "GTViewController",
+        "PitchView"
+      ],
+      [
+        "Bundle",
+        "ComponentName"
+      ],
+      [
+        "MIDI",
+        "OSC (Open Sound Control)"
+      ],
+      [
+        "PdExtended ",
+        "libpd "
+      ],
+      [
+        "Atsuke",
+        "Frank Barknecht"
+      ],
+      [
+        "PdDispatcher ",
+        "PdUiDispatcher "
+      ],
+      [
+        "PdService",
+        "libpd"
+      ],
+      [
+        "Android Native Development Toolkit (NDK)",
+        "Android Software Development Kit (SDK)"
+      ],
+      [
+        "GuitarTuner",
+        "iOS devices"
+      ],
+      [
+        "Android Market",
+        "libpd"
+      ],
+      [
+        "Inlet",
+        "Outlet "
+      ],
+      [
+        "O'Reilly Media",
+        "Safari Books Online"
+      ],
+      [
+        "PdDispatcher",
+        "libpd"
+      ],
+      [
+        "RjDj",
+        "your.server.com"
+      ],
+      [
+        "Bérenger Recoules",
+        "RjDj"
+      ],
+      [
+        "Pd patch",
+        "libpd library"
+      ],
+      [
+        "Android",
+        "PdService"
+      ],
+      [
+        "Cruz",
+        "Jordan"
+      ],
+      [
+        "O'Reilly Media",
+        "Shop O'Reilly Media"
+      ],
+      [
+        "Android ",
+        "iPhone "
+      ],
+      [
+        "PdAudio ",
+        "libpd "
+      ],
+      [
+        "Android Audio ",
+        "GuitarTunerActivity "
+      ],
+      [
+        "Hans-Christoph Steiner",
+        "libpd"
+      ],
+      [
+        "GTAppDelegate",
+        "PdAudioController"
+      ],
+      [
+        "Android Development Tools (ADT)",
+        "Eclipse "
+      ],
+      [
+        "PdBase",
+        "fiddle~"
+      ],
+      [
+        "Android Software Development Kit (SDK)",
+        "Eclipse"
+      ],
+      [
+        "PdUiDispatcher",
+        "ScenePlayer app"
+      ],
+      [
+        "Pd ",
+        "libpd "
+      ],
+      [
+        "PdAudio ",
+        "System "
+      ],
+      [
+        "Git submodule",
+        "libpd-ios"
+      ],
+      [
+        "Roman Haefeli",
+        "World Quantizer"
+      ],
+      [
+        "Pd",
+        "World Athletics Championship "
+      ],
+      [
+        "Lazy Class Loading",
+        "libpd"
+      ],
+      [
+        "Martin Roth",
+        "iOS components of libpd"
+      ]
+    ],
+    "count": 202,
+    "create_time": 1754592306,
+    "update_time": 1754592306,
+    "_id": "doc-f785b686e86e121500f8dad3c7bde5c7"
+  }
+}
